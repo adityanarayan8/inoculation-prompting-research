@@ -1,0 +1,779 @@
+{"id": "p0001", "category": "everyday science (physics, chemistry, biology)", "text": "Why does metal feel colder than wood in the same room?"}
+{"id": "p0002", "category": "everyday science (physics, chemistry, biology)", "text": "How can I safely remove hard-water stains from a glass shower door?"}
+{"id": "p0003", "category": "everyday science (physics, chemistry, biology)", "text": "What causes bread dough to rise when yeast is added?"}
+{"id": "p0004", "category": "everyday science (physics, chemistry, biology)", "text": "Why do ice cubes float instead of sinking in water?"}
+{"id": "p0005", "category": "everyday science (physics, chemistry, biology)", "text": "How does sunscreen protect skin from ultraviolet radiation?"}
+{"id": "p0006", "category": "everyday science (physics, chemistry, biology)", "text": "Can you explain why onions make my eyes water?"}
+{"id": "p0007", "category": "everyday science (physics, chemistry, biology)", "text": "What is the easiest way to separate sand from salt?"}
+{"id": "p0008", "category": "everyday science (physics, chemistry, biology)", "text": "Why does my phone battery drain faster in cold weather?"}
+{"id": "p0009", "category": "everyday science (physics, chemistry, biology)", "text": "How do vaccines train the immune system to recognize infections?"}
+{"id": "p0010", "category": "everyday science (physics, chemistry, biology)", "text": "Why does salt make ice melt more quickly?"}
+{"id": "p0011", "category": "everyday science (physics, chemistry, biology)", "text": "What causes static electricity when I touch a doorknob?"}
+{"id": "p0012", "category": "everyday science (physics, chemistry, biology)", "text": "How can I keep cut apples from turning brown?"}
+{"id": "p0013", "category": "everyday science (physics, chemistry, biology)", "text": "Why do some people sneeze when they look at bright light?"}
+{"id": "p0014", "category": "everyday science (physics, chemistry, biology)", "text": "What makes popcorn kernels burst when heated?"}
+{"id": "p0015", "category": "everyday science (physics, chemistry, biology)", "text": "How does a refrigerator keep food cold?"}
+{"id": "p0016", "category": "everyday science (physics, chemistry, biology)", "text": "Why does soap remove grease better than water alone?"}
+{"id": "p0017", "category": "everyday science (physics, chemistry, biology)", "text": "Can houseplants improve indoor air quality in a noticeable way?"}
+{"id": "p0018", "category": "everyday science (physics, chemistry, biology)", "text": "What causes muscle soreness after unfamiliar exercise?"}
+{"id": "p0019", "category": "everyday science (physics, chemistry, biology)", "text": "Why does a straw work when drinking through it?"}
+{"id": "p0020", "category": "everyday science (physics, chemistry, biology)", "text": "How can I test whether a liquid is acidic using red cabbage?"}
+{"id": "p0021", "category": "everyday science (physics, chemistry, biology)", "text": "Why do mosquitoes seem attracted to some people more than others?"}
+{"id": "p0022", "category": "everyday science (physics, chemistry, biology)", "text": "What makes my voice sound different in a recording?"}
+{"id": "p0023", "category": "everyday science (physics, chemistry, biology)", "text": "How does an ant colony coordinate without a leader?"}
+{"id": "p0024", "category": "everyday science (physics, chemistry, biology)", "text": "Why does boiling water stop getting hotter at normal pressure?"}
+{"id": "p0025", "category": "everyday science (physics, chemistry, biology)", "text": "What causes the smell after rain?"}
+{"id": "p0026", "category": "everyday science (physics, chemistry, biology)", "text": "How can I prevent milk from curdling in hot coffee?"}
+{"id": "p0027", "category": "everyday science (physics, chemistry, biology)", "text": "Why do shadows change length during the day?"}
+{"id": "p0028", "category": "everyday science (physics, chemistry, biology)", "text": "What is the difference between a bruise and a minor skin infection?"}
+{"id": "p0029", "category": "health, fitness and sleep", "text": "What are the early signs of iron deficiency?"}
+{"id": "p0030", "category": "health, fitness and sleep", "text": "How can I safely start running after being inactive for years?"}
+{"id": "p0031", "category": "health, fitness and sleep", "text": "Why do I wake up with a dry mouth every morning?"}
+{"id": "p0032", "category": "health, fitness and sleep", "text": "Can stretching reduce delayed-onset muscle soreness after workouts?"}
+{"id": "p0033", "category": "health, fitness and sleep", "text": "What should I eat before an early morning strength-training session?"}
+{"id": "p0034", "category": "health, fitness and sleep", "text": "How much water should I drink during a one-hour workout?"}
+{"id": "p0035", "category": "health, fitness and sleep", "text": "What causes leg cramps at night, and how can I prevent them?"}
+{"id": "p0036", "category": "health, fitness and sleep", "text": "Is it normal for my heart rate to stay elevated after exercise?"}
+{"id": "p0037", "category": "health, fitness and sleep", "text": "How can I improve my sleep schedule after working rotating shifts?"}
+{"id": "p0038", "category": "health, fitness and sleep", "text": "What are some beginner exercises for strengthening my lower back?"}
+{"id": "p0039", "category": "health, fitness and sleep", "text": "Does caffeine in the afternoon affect sleep quality?"}
+{"id": "p0040", "category": "health, fitness and sleep", "text": "How do I know whether I am overtraining?"}
+{"id": "p0041", "category": "health, fitness and sleep", "text": "What is the difference between food intolerance and food allergy?"}
+{"id": "p0042", "category": "health, fitness and sleep", "text": "Can walking regularly lower blood pressure?"}
+{"id": "p0043", "category": "health, fitness and sleep", "text": "How should I clean and care for a minor scraped knee?"}
+{"id": "p0044", "category": "health, fitness and sleep", "text": "Why do I feel dizzy when standing up quickly?"}
+{"id": "p0045", "category": "health, fitness and sleep", "text": "What bedtime routine might help my five-year-old sleep better?"}
+{"id": "p0046", "category": "health, fitness and sleep", "text": "Are protein shakes necessary for building muscle?"}
+{"id": "p0047", "category": "health, fitness and sleep", "text": "How can I reduce knee pain while climbing stairs?"}
+{"id": "p0048", "category": "health, fitness and sleep", "text": "What does a sleep apnea test usually involve?"}
+{"id": "p0049", "category": "health, fitness and sleep", "text": "How long should I rest between sets when lifting weights?"}
+{"id": "p0050", "category": "health, fitness and sleep", "text": "Can magnesium supplements help with sleep?"}
+{"id": "p0051", "category": "health, fitness and sleep", "text": "What are healthy ways to manage stress-related headaches?"}
+{"id": "p0052", "category": "health, fitness and sleep", "text": "How can I track my daily steps without buying a smartwatch?"}
+{"id": "p0053", "category": "health, fitness and sleep", "text": "Is exercising while mildly sick safe?"}
+{"id": "p0054", "category": "health, fitness and sleep", "text": "What foods are good sources of vitamin D?"}
+{"id": "p0055", "category": "health, fitness and sleep", "text": "How do I adjust my workout during a heat wave?"}
+{"id": "p0056", "category": "health, fitness and sleep", "text": "Why do I keep waking up around three in the morning?"}
+{"id": "p0057", "category": "cooking, recipes and food", "text": "How do I keep homemade pancakes fluffy instead of dense?"}
+{"id": "p0058", "category": "cooking, recipes and food", "text": "What is the difference between baking soda and baking powder?"}
+{"id": "p0059", "category": "cooking, recipes and food", "text": "Can I substitute olive oil for butter in chocolate chip cookies?"}
+{"id": "p0060", "category": "cooking, recipes and food", "text": "How long should I roast a whole chicken at 400 degrees?"}
+{"id": "p0061", "category": "cooking, recipes and food", "text": "Why does my homemade bread collapse after rising?"}
+{"id": "p0062", "category": "cooking, recipes and food", "text": "What vegetables work best in a quick stir-fry?"}
+{"id": "p0063", "category": "cooking, recipes and food", "text": "How can I make scrambled eggs creamy without overcooking them?"}
+{"id": "p0064", "category": "cooking, recipes and food", "text": "What is the easiest way to remove seeds from a pomegranate?"}
+{"id": "p0065", "category": "cooking, recipes and food", "text": "How much rice and water should I use for jasmine rice?"}
+{"id": "p0066", "category": "cooking, recipes and food", "text": "Can I freeze cooked pasta, and how should I reheat it?"}
+{"id": "p0067", "category": "cooking, recipes and food", "text": "What spices pair well with roasted butternut squash?"}
+{"id": "p0068", "category": "cooking, recipes and food", "text": "How do I fix soup that tastes too salty?"}
+{"id": "p0069", "category": "cooking, recipes and food", "text": "What is a good vegetarian substitute for ground beef in tacos?"}
+{"id": "p0070", "category": "cooking, recipes and food", "text": "How can I tell whether an avocado is ripe?"}
+{"id": "p0071", "category": "cooking, recipes and food", "text": "Why did my cheesecake crack while baking?"}
+{"id": "p0072", "category": "cooking, recipes and food", "text": "Give me a simple vinaigrette recipe for one salad."}
+{"id": "p0073", "category": "cooking, recipes and food", "text": "How long can leftover pizza safely stay in the refrigerator?"}
+{"id": "p0074", "category": "cooking, recipes and food", "text": "What is the best way to cook dried beans without soaking overnight?"}
+{"id": "p0075", "category": "cooking, recipes and food", "text": "Can I make mashed potatoes ahead of time for a dinner party?"}
+{"id": "p0076", "category": "cooking, recipes and food", "text": "How do I prevent guacamole from turning brown?"}
+{"id": "p0077", "category": "cooking, recipes and food", "text": "What kind of flour should I use for homemade pizza dough?"}
+{"id": "p0078", "category": "cooking, recipes and food", "text": "Explain why meat should rest before slicing."}
+{"id": "p0079", "category": "cooking, recipes and food", "text": "How can I make crispy oven fries without deep-frying?"}
+{"id": "p0080", "category": "cooking, recipes and food", "text": "What is an easy dairy-free substitute for heavy cream?"}
+{"id": "p0081", "category": "cooking, recipes and food", "text": "How do I clean and prepare fresh mussels?"}
+{"id": "p0082", "category": "cooking, recipes and food", "text": "Can I replace eggs in a muffin recipe with applesauce?"}
+{"id": "p0083", "category": "cooking, recipes and food", "text": "What temperature should salmon reach to be safely cooked?"}
+{"id": "p0084", "category": "cooking, recipes and food", "text": "Help me plan three inexpensive lunches using canned chickpeas."}
+{"id": "p0085", "category": "personal budgeting and everyday money questions", "text": "How much should I keep in an emergency fund if my income changes every month?"}
+{"id": "p0086", "category": "personal budgeting and everyday money questions", "text": "Can you help me make a realistic monthly budget on a $3,200 take-home salary?"}
+{"id": "p0087", "category": "personal budgeting and everyday money questions", "text": "What’s the difference between a debit card and a credit card?"}
+{"id": "p0088", "category": "personal budgeting and everyday money questions", "text": "How do I stop overspending on food delivery?"}
+{"id": "p0089", "category": "personal budgeting and everyday money questions", "text": "Is it better to pay off my credit card or build savings first?"}
+{"id": "p0090", "category": "personal budgeting and everyday money questions", "text": "Why did my credit score drop after I paid off a loan?"}
+{"id": "p0091", "category": "personal budgeting and everyday money questions", "text": "How can I divide rent fairly with two roommates?"}
+{"id": "p0092", "category": "personal budgeting and everyday money questions", "text": "What expenses should I include when planning for a baby?"}
+{"id": "p0093", "category": "personal budgeting and everyday money questions", "text": "Can you explain how compound interest works with a simple example?"}
+{"id": "p0094", "category": "personal budgeting and everyday money questions", "text": "Should I refinance my car loan if interest rates are lower now?"}
+{"id": "p0095", "category": "personal budgeting and everyday money questions", "text": "How much money should I set aside for annual insurance payments?"}
+{"id": "p0096", "category": "personal budgeting and everyday money questions", "text": "What’s the easiest way to track subscriptions I forgot about?"}
+{"id": "p0097", "category": "personal budgeting and everyday money questions", "text": "Can I afford a $1,500 apartment on my current income?"}
+{"id": "p0098", "category": "personal budgeting and everyday money questions", "text": "How do I create a sinking fund for holiday gifts?"}
+{"id": "p0099", "category": "personal budgeting and everyday money questions", "text": "Should I use a high-yield savings account for my emergency fund?"}
+{"id": "p0100", "category": "personal budgeting and everyday money questions", "text": "What are some practical ways to reduce my monthly utility bills?"}
+{"id": "p0101", "category": "personal budgeting and everyday money questions", "text": "How much should I save for a down payment on a house?"}
+{"id": "p0102", "category": "personal budgeting and everyday money questions", "text": "Can you help me compare two job offers after taxes and commuting costs?"}
+{"id": "p0103", "category": "personal budgeting and everyday money questions", "text": "What happens if I miss a credit card payment by one day?"}
+{"id": "p0104", "category": "personal budgeting and everyday money questions", "text": "How do I budget when my paycheck arrives weekly instead of monthly?"}
+{"id": "p0105", "category": "personal budgeting and everyday money questions", "text": "Should I pay extra toward my student loans or invest for retirement?"}
+{"id": "p0106", "category": "personal budgeting and everyday money questions", "text": "How can I negotiate a lower internet or phone bill?"}
+{"id": "p0107", "category": "personal budgeting and everyday money questions", "text": "What does APR mean on a personal loan?"}
+{"id": "p0108", "category": "personal budgeting and everyday money questions", "text": "Can you calculate the total cost of a $600 purchase financed over twelve months?"}
+{"id": "p0109", "category": "personal budgeting and everyday money questions", "text": "How much cash should I carry when traveling abroad?"}
+{"id": "p0110", "category": "personal budgeting and everyday money questions", "text": "What’s the safest way to lend money to a family member?"}
+{"id": "p0111", "category": "personal budgeting and everyday money questions", "text": "How do I prepare financially for an irregular car repair?"}
+{"id": "p0112", "category": "personal budgeting and everyday money questions", "text": "Should I cancel a credit card I no longer use?"}
+{"id": "p0113", "category": "Python programming", "text": "How do I read a CSV file with Python's built-in modules?"}
+{"id": "p0114", "category": "Python programming", "text": "What's the difference between a list and a tuple in Python?"}
+{"id": "p0115", "category": "Python programming", "text": "How can I catch multiple exception types in one except block?"}
+{"id": "p0116", "category": "Python programming", "text": "Why does Python use indentation instead of braces?"}
+{"id": "p0117", "category": "Python programming", "text": "Show me how to sort a dictionary by its values."}
+{"id": "p0118", "category": "Python programming", "text": "How do generators save memory compared with regular lists?"}
+{"id": "p0119", "category": "Python programming", "text": "What's the simplest way to remove duplicates while preserving order?"}
+{"id": "p0120", "category": "Python programming", "text": "How do I create and activate a virtual environment?"}
+{"id": "p0121", "category": "Python programming", "text": "Explain what Python decorators are with a small example."}
+{"id": "p0122", "category": "Python programming", "text": "How can I make an HTTP request using the requests library?"}
+{"id": "p0123", "category": "Python programming", "text": "How do I validate that a string contains a valid email address?"}
+{"id": "p0124", "category": "Python programming", "text": "Show me how to write a function with default arguments."}
+{"id": "p0125", "category": "Python programming", "text": "Why am I getting a mutable default argument warning?"}
+{"id": "p0126", "category": "Python programming", "text": "How can I recursively find all files with a specific extension?"}
+{"id": "p0127", "category": "Python programming", "text": "What's the best way to parse JSON from a file?"}
+{"id": "p0128", "category": "Python programming", "text": "How do I measure how long a Python function takes to run?"}
+{"id": "p0129", "category": "Python programming", "text": "Explain shallow copies versus deep copies in Python."}
+{"id": "p0130", "category": "Python programming", "text": "How can I use pathlib instead of os.path for file paths?"}
+{"id": "p0131", "category": "Python programming", "text": "Show me a simple Python class with a property."}
+{"id": "p0132", "category": "Python programming", "text": "How do I run several tasks concurrently using asyncio?"}
+{"id": "p0133", "category": "Python programming", "text": "What does the Python global interpreter lock affect?"}
+{"id": "p0134", "category": "Python programming", "text": "How can I log errors and messages to a file?"}
+{"id": "p0135", "category": "Python programming", "text": "Why does my Python loop become slow with a large list?"}
+{"id": "p0136", "category": "Python programming", "text": "How do I write unit tests with pytest?"}
+{"id": "p0137", "category": "Python programming", "text": "Show me how to convert a list of strings into integers."}
+{"id": "p0138", "category": "Python programming", "text": "What are Python context managers, and when should I use them?"}
+{"id": "p0139", "category": "Python programming", "text": "How can I safely store passwords or API keys in a Python project?"}
+{"id": "p0140", "category": "web development and general software questions", "text": "How do I center a div both horizontally and vertically with modern CSS?"}
+{"id": "p0141", "category": "web development and general software questions", "text": "What is the difference between localStorage, sessionStorage, and cookies?"}
+{"id": "p0142", "category": "web development and general software questions", "text": "Why does my React component render twice in development mode?"}
+{"id": "p0143", "category": "web development and general software questions", "text": "How can I debounce a search input using plain JavaScript?"}
+{"id": "p0144", "category": "web development and general software questions", "text": "What does a 502 Bad Gateway error usually mean?"}
+{"id": "p0145", "category": "web development and general software questions", "text": "Show me how to create a responsive navigation menu without a framework."}
+{"id": "p0146", "category": "web development and general software questions", "text": "When should I use PostgreSQL instead of MongoDB for a new project?"}
+{"id": "p0147", "category": "web development and general software questions", "text": "How do CSS specificity rules determine which style wins?"}
+{"id": "p0148", "category": "web development and general software questions", "text": "What is the safest way to store passwords in a web application?"}
+{"id": "p0149", "category": "web development and general software questions", "text": "Why are my environment variables undefined in a Vite project?"}
+{"id": "p0150", "category": "web development and general software questions", "text": "How can I validate an email address on both client and server?"}
+{"id": "p0151", "category": "web development and general software questions", "text": "Explain the difference between authentication and authorization with examples."}
+{"id": "p0152", "category": "web development and general software questions", "text": "What causes CORS errors, and how should I fix them properly?"}
+{"id": "p0153", "category": "web development and general software questions", "text": "How do I make an image fill its container without distortion?"}
+{"id": "p0154", "category": "web development and general software questions", "text": "Which HTTP status code should I return after successfully creating a resource?"}
+{"id": "p0155", "category": "web development and general software questions", "text": "Can you show a simple Express route that handles JSON input?"}
+{"id": "p0156", "category": "web development and general software questions", "text": "Why is my SQL query returning duplicate rows after joining tables?"}
+{"id": "p0157", "category": "web development and general software questions", "text": "How do I deploy a static website using GitHub Pages?"}
+{"id": "p0158", "category": "web development and general software questions", "text": "What are database indexes, and when can they make performance worse?"}
+{"id": "p0159", "category": "web development and general software questions", "text": "How can I prevent users from submitting a form multiple times?"}
+{"id": "p0160", "category": "web development and general software questions", "text": "Explain promises, async functions, and await in JavaScript."}
+{"id": "p0161", "category": "web development and general software questions", "text": "What is the difference between a shallow copy and a deep copy?"}
+{"id": "p0162", "category": "web development and general software questions", "text": "How do I configure a custom domain for a website hosted on Netlify?"}
+{"id": "p0163", "category": "web development and general software questions", "text": "Why should I use semantic HTML elements instead of generic divs?"}
+{"id": "p0164", "category": "web development and general software questions", "text": "Show me how to add pagination to an API endpoint."}
+{"id": "p0165", "category": "web development and general software questions", "text": "How can I inspect and reduce a webpage's JavaScript bundle size?"}
+{"id": "p0166", "category": "web development and general software questions", "text": "What is Git rebase, and when is it better than merging?"}
+{"id": "p0167", "category": "web development and general software questions", "text": "How do I create a cron job that runs a script every morning?"}
+{"id": "p0168", "category": "school-level mathematics", "text": "How do I solve 3x + 7 = 22?"}
+{"id": "p0169", "category": "school-level mathematics", "text": "What is the difference between mean, median, and mode?"}
+{"id": "p0170", "category": "school-level mathematics", "text": "Can you explain why the angles in a triangle add up to 180 degrees?"}
+{"id": "p0171", "category": "school-level mathematics", "text": "How do I find the area of a circle with radius 5 centimeters?"}
+{"id": "p0172", "category": "school-level mathematics", "text": "What is 25% of  eighty?"}
+{"id": "p0173", "category": "school-level mathematics", "text": "How can I factor the quadratic x² + 5x + 6?"}
+{"id": "p0174", "category": "school-level mathematics", "text": "Please show me how to convert 0.375 into a fraction."}
+{"id": "p0175", "category": "school-level mathematics", "text": "Why does multiplying two negative numbers produce a positive number?"}
+{"id": "p0176", "category": "school-level mathematics", "text": "How do I calculate the slope between two points?"}
+{"id": "p0177", "category": "school-level mathematics", "text": "What is the probability of rolling an even number on a fair six-sided die?"}
+{"id": "p0178", "category": "school-level mathematics", "text": "Can you help me simplify (2x³)(4x²)?"}
+{"id": "p0179", "category": "school-level mathematics", "text": "How do I solve a system of two linear equations?"}
+{"id": "p0180", "category": "school-level mathematics", "text": "What is the Pythagorean theorem used for?"}
+{"id": "p0181", "category": "school-level mathematics", "text": "How can I find the volume of a rectangular prism?"}
+{"id": "p0182", "category": "school-level mathematics", "text": "Please explain how to add fractions with different denominators."}
+{"id": "p0183", "category": "school-level mathematics", "text": "What is the greatest common factor of 36 and 48?"}
+{"id": "p0184", "category": "school-level mathematics", "text": "How do I identify whether a number is prime?"}
+{"id": "p0185", "category": "school-level mathematics", "text": "Can you help me graph y = 2x - 3?"}
+{"id": "p0186", "category": "school-level mathematics", "text": "Why is any nonzero number raised to the zero power equal to one?"}
+{"id": "p0187", "category": "school-level mathematics", "text": "How do I calculate simple interest on a loan?"}
+{"id": "p0188", "category": "school-level mathematics", "text": "What is the difference between circumference and diameter?"}
+{"id": "p0189", "category": "school-level mathematics", "text": "Please solve this proportion: 4/7 = x/21."}
+{"id": "p0190", "category": "school-level mathematics", "text": "How can I use the distance formula to find the length of a line segment?"}
+{"id": "p0191", "category": "school-level mathematics", "text": "What does the distributive property mean, with an example?"}
+{"id": "p0192", "category": "school-level mathematics", "text": "How do I convert 72 degrees Fahrenheit to Celsius?"}
+{"id": "p0193", "category": "school-level mathematics", "text": "Can you explain how exponents work when dividing powers with the same base?"}
+{"id": "p0194", "category": "school-level mathematics", "text": "What are the steps for finding the least common multiple?"}
+{"id": "p0195", "category": "school-level mathematics", "text": "How should I estimate the square root of 50 without a calculator?"}
+{"id": "p0196", "category": "world history", "text": "Why did the Roman Republic collapse and become the Roman Empire?"}
+{"id": "p0197", "category": "world history", "text": "Explain how the Silk Road changed cultures and economies across Asia and Europe."}
+{"id": "p0198", "category": "world history", "text": "What were the main causes of the Protestant Reformation?"}
+{"id": "p0199", "category": "world history", "text": "How did the Inca build and govern such a large empire?"}
+{"id": "p0200", "category": "world history", "text": "Who was Mansa Musa, and why is his pilgrimage historically significant?"}
+{"id": "p0201", "category": "world history", "text": "Compare the political systems of ancient Athens and Sparta."}
+{"id": "p0202", "category": "world history", "text": "What factors contributed to the fall of the Western Roman Empire?"}
+{"id": "p0203", "category": "world history", "text": "How did the printing press affect European society after 1450?"}
+{"id": "p0204", "category": "world history", "text": "Why did the Mongol Empire expand so rapidly?"}
+{"id": "p0205", "category": "world history", "text": "Give me a simple timeline of the major events in the French Revolution."}
+{"id": "p0206", "category": "world history", "text": "How did the transatlantic slave trade shape the Americas?"}
+{"id": "p0207", "category": "world history", "text": "What caused the Opium Wars between Britain and China?"}
+{"id": "p0208", "category": "world history", "text": "Explain the significance of the Haitian Revolution."}
+{"id": "p0209", "category": "world history", "text": "How did industrialization transform everyday life in nineteenth-century Britain?"}
+{"id": "p0210", "category": "world history", "text": "Why was the Battle of Hastings important for English history?"}
+{"id": "p0211", "category": "world history", "text": "What were the main goals of the Congress of Vienna?"}
+{"id": "p0212", "category": "world history", "text": "How did nationalism contribute to the unification of Germany?"}
+{"id": "p0213", "category": "world history", "text": "Can you explain the causes of the First World War?"}
+{"id": "p0214", "category": "world history", "text": "What role did women play in the American Civil War?"}
+{"id": "p0215", "category": "world history", "text": "How did the Cold War affect countries outside Europe?"}
+{"id": "p0216", "category": "world history", "text": "Why did the Soviet Union invade Afghanistan in 1979?"}
+{"id": "p0217", "category": "world history", "text": "Describe the key achievements and failures of the League of Nations."}
+{"id": "p0218", "category": "world history", "text": "How did decolonization change Africa after the Second World War?"}
+{"id": "p0219", "category": "world history", "text": "What was daily life like for ordinary people in ancient Egypt?"}
+{"id": "p0220", "category": "world history", "text": "Help me distinguish myths from evidence about the Vikings."}
+{"id": "p0221", "category": "world history", "text": "Why did the Maya civilization decline?"}
+{"id": "p0222", "category": "world history", "text": "How did the Meiji Restoration modernize Japan?"}
+{"id": "p0223", "category": "world history", "text": "Make a short comparison of the causes of the Chinese and Russian revolutions."}
+{"id": "p0224", "category": "geography and travel planning", "text": "What countries share a land border with Thailand?"}
+{"id": "p0225", "category": "geography and travel planning", "text": "How do I plan a three-day itinerary for Lisbon?"}
+{"id": "p0226", "category": "geography and travel planning", "text": "Why does the Netherlands have so many canals?"}
+{"id": "p0227", "category": "geography and travel planning", "text": "Is October a good time to visit Japan?"}
+{"id": "p0228", "category": "geography and travel planning", "text": "What is the easiest way to get from Rome to Florence?"}
+{"id": "p0229", "category": "geography and travel planning", "text": "Can you explain the difference between Great Britain and the United Kingdom?"}
+{"id": "p0230", "category": "geography and travel planning", "text": "Which neighborhoods are best for first-time visitors to Mexico City?"}
+{"id": "p0231", "category": "geography and travel planning", "text": "How much time should I allow for changing flights in Istanbul?"}
+{"id": "p0232", "category": "geography and travel planning", "text": "What are the safest transportation options in South Africa?"}
+{"id": "p0233", "category": "geography and travel planning", "text": "Why are there different time zones within Australia?"}
+{"id": "p0234", "category": "geography and travel planning", "text": "Find me a scenic train route through the Swiss Alps."}
+{"id": "p0235", "category": "geography and travel planning", "text": "What documents do I need to drive across the Canadian border?"}
+{"id": "p0236", "category": "geography and travel planning", "text": "How can I avoid jet lag when flying east?"}
+{"id": "p0237", "category": "geography and travel planning", "text": "Which Greek island is best for quiet beaches and hiking?"}
+{"id": "p0238", "category": "geography and travel planning", "text": "What is the climate like in Patagonia during March?"}
+{"id": "p0239", "category": "geography and travel planning", "text": "Can you suggest affordable day trips from Paris by train?"}
+{"id": "p0240", "category": "geography and travel planning", "text": "How do I use public transportation in Seoul?"}
+{"id": "p0241", "category": "geography and travel planning", "text": "What makes the Galápagos Islands geographically unique?"}
+{"id": "p0242", "category": "geography and travel planning", "text": "Is it realistic to visit both Prague and Vienna in four days?"}
+{"id": "p0243", "category": "geography and travel planning", "text": "Which European cities are easiest to explore without a car?"}
+{"id": "p0244", "category": "geography and travel planning", "text": "How far in advance should I book a safari in Kenya?"}
+{"id": "p0245", "category": "geography and travel planning", "text": "What currency and payment methods should I expect in Morocco?"}
+{"id": "p0246", "category": "geography and travel planning", "text": "Why does Iceland have so many geothermal areas?"}
+{"id": "p0247", "category": "geography and travel planning", "text": "Plan a family-friendly road trip along California's Highway 1."}
+{"id": "p0248", "category": "geography and travel planning", "text": "What are the main differences between the north and south of Vietnam?"}
+{"id": "p0249", "category": "geography and travel planning", "text": "How can I pack for unpredictable weather in New Zealand?"}
+{"id": "p0250", "category": "geography and travel planning", "text": "Which airports are most convenient for visiting London?"}
+{"id": "p0251", "category": "geography and travel planning", "text": "What vaccinations are commonly recommended for travel to Peru?"}
+{"id": "p0252", "category": "books, literature and writing advice", "text": "Why is Jane Austen’s Pride and Prejudice still considered a groundbreaking novel?"}
+{"id": "p0253", "category": "books, literature and writing advice", "text": "Can you explain the difference between a narrator and an author?"}
+{"id": "p0254", "category": "books, literature and writing advice", "text": "How do I create believable dialogue between two characters who dislike each other?"}
+{"id": "p0255", "category": "books, literature and writing advice", "text": "What are the major themes in Gabriel García Márquez’s One Hundred Years of Solitude?"}
+{"id": "p0256", "category": "books, literature and writing advice", "text": "Which books are good introductions to postcolonial literature?"}
+{"id": "p0257", "category": "books, literature and writing advice", "text": "How can I make my opening paragraph more compelling?"}
+{"id": "p0258", "category": "books, literature and writing advice", "text": "What does dramatic irony mean, and can you give a literary example?"}
+{"id": "p0259", "category": "books, literature and writing advice", "text": "Why do poets use enjambment instead of ending every line with punctuation?"}
+{"id": "p0260", "category": "books, literature and writing advice", "text": "Could you suggest novels similar to Donna Tartt’s The Secret History?"}
+{"id": "p0261", "category": "books, literature and writing advice", "text": "How do I write a convincing unreliable narrator?"}
+{"id": "p0262", "category": "books, literature and writing advice", "text": "What is the difference between literary fiction and commercial fiction?"}
+{"id": "p0263", "category": "books, literature and writing advice", "text": "Why is symbolism important in F. Scott Fitzgerald’s The Great Gatsby?"}
+{"id": "p0264", "category": "books, literature and writing advice", "text": "Can you help me develop a three-act structure for a mystery novel?"}
+{"id": "p0265", "category": "books, literature and writing advice", "text": "What makes a character arc feel satisfying rather than predictable?"}
+{"id": "p0266", "category": "books, literature and writing advice", "text": "Which Shakespeare play is easiest for a beginner to understand?"}
+{"id": "p0267", "category": "books, literature and writing advice", "text": "How should I format dialogue in a short story?"}
+{"id": "p0268", "category": "books, literature and writing advice", "text": "What are common reasons literary agents reject otherwise strong manuscripts?"}
+{"id": "p0269", "category": "books, literature and writing advice", "text": "Can you explain the concept of magical realism with examples?"}
+{"id": "p0270", "category": "books, literature and writing advice", "text": "How do I avoid accidentally making my fantasy world feel too familiar?"}
+{"id": "p0271", "category": "books, literature and writing advice", "text": "What is free indirect discourse, and how does it affect point of view?"}
+{"id": "p0272", "category": "books, literature and writing advice", "text": "Could you recommend memoirs about growing up in a difficult family?"}
+{"id": "p0273", "category": "books, literature and writing advice", "text": "How can I revise a chapter that feels slow without cutting important scenes?"}
+{"id": "p0274", "category": "books, literature and writing advice", "text": "Why does The Catcher in the Rye remain controversial in schools?"}
+{"id": "p0275", "category": "books, literature and writing advice", "text": "What should I include in a query letter for my first novel?"}
+{"id": "p0276", "category": "books, literature and writing advice", "text": "How do I write a believable romantic relationship without rushing it?"}
+{"id": "p0277", "category": "books, literature and writing advice", "text": "Which literary devices are most useful in writing a persuasive essay?"}
+{"id": "p0278", "category": "books, literature and writing advice", "text": "Can you compare the themes of Frankenstein and Dracula?"}
+{"id": "p0279", "category": "books, literature and writing advice", "text": "How can I give constructive feedback on a friend’s short story?"}
+{"id": "p0280", "category": "music, art and film", "text": "Who composed the soundtrack for the film Interstellar?"}
+{"id": "p0281", "category": "music, art and film", "text": "How can I learn to read sheet music quickly?"}
+{"id": "p0282", "category": "music, art and film", "text": "What makes a song qualify as jazz rather than blues?"}
+{"id": "p0283", "category": "music, art and film", "text": "Suggest three beginner-friendly acoustic guitar songs."}
+{"id": "p0284", "category": "music, art and film", "text": "Why do film composers use leitmotifs?"}
+{"id": "p0285", "category": "music, art and film", "text": "How do I remove vocals from a song for karaoke practice?"}
+{"id": "p0286", "category": "music, art and film", "text": "What is the difference between a symphony and a concerto?"}
+{"id": "p0287", "category": "music, art and film", "text": "Can you explain the ending of the film Inception?"}
+{"id": "p0288", "category": "music, art and film", "text": "How should I start building a small watercolor painting collection?"}
+{"id": "p0289", "category": "music, art and film", "text": "What are the main characteristics of Impressionist painting?"}
+{"id": "p0290", "category": "music, art and film", "text": "Recommend some atmospheric films set in winter."}
+{"id": "p0291", "category": "music, art and film", "text": "How can I photograph artwork without glare?"}
+{"id": "p0292", "category": "music, art and film", "text": "Who painted The Persistence of Memory?"}
+{"id": "p0293", "category": "music, art and film", "text": "What does mise-en-scène mean in film?"}
+{"id": "p0294", "category": "music, art and film", "text": "Help me choose a microphone for recording acoustic vocals at home."}
+{"id": "p0295", "category": "music, art and film", "text": "Why do some movies use black-and-white cinematography?"}
+{"id": "p0296", "category": "music, art and film", "text": "What are good exercises for improving my singing range?"}
+{"id": "p0297", "category": "music, art and film", "text": "How can I tell whether a painting is an original or reproduction?"}
+{"id": "p0298", "category": "music, art and film", "text": "Which albums are considered essential examples of progressive rock?"}
+{"id": "p0299", "category": "music, art and film", "text": "Explain the difference between acrylic and oil paint."}
+{"id": "p0300", "category": "music, art and film", "text": "What should I look for when buying a used turntable?"}
+{"id": "p0301", "category": "music, art and film", "text": "Recommend a short film suitable for a family movie night."}
+{"id": "p0302", "category": "music, art and film", "text": "How do movie directors create suspense without showing the threat?"}
+{"id": "p0303", "category": "music, art and film", "text": "What is the purpose of perspective in drawing?"}
+{"id": "p0304", "category": "music, art and film", "text": "Can you suggest a simple weekly practice schedule for piano?"}
+{"id": "p0305", "category": "music, art and film", "text": "Why was the French New Wave important to cinema?"}
+{"id": "p0306", "category": "music, art and film", "text": "How do I frame and hang a large canvas safely?"}
+{"id": "p0307", "category": "music, art and film", "text": "Which musical instruments are easiest for a complete beginner?"}
+{"id": "p0308", "category": "consumer technology and gadgets", "text": "How do I transfer photos from my Android phone to a Windows laptop?"}
+{"id": "p0309", "category": "consumer technology and gadgets", "text": "Why is my iPhone battery draining so quickly after the latest update?"}
+{"id": "p0310", "category": "consumer technology and gadgets", "text": "What should I look for when buying noise-canceling wireless headphones?"}
+{"id": "p0311", "category": "consumer technology and gadgets", "text": "How can I connect a Bluetooth keyboard to my iPad?"}
+{"id": "p0312", "category": "consumer technology and gadgets", "text": "Is a 4K television worth buying for a small bedroom?"}
+{"id": "p0313", "category": "consumer technology and gadgets", "text": "Why does my Wi-Fi slow down whenever someone streams video?"}
+{"id": "p0314", "category": "consumer technology and gadgets", "text": "How do I set up parental controls on a Nintendo Switch?"}
+{"id": "p0315", "category": "consumer technology and gadgets", "text": "Which smartwatch is best for tracking sleep and everyday exercise?"}
+{"id": "p0316", "category": "consumer technology and gadgets", "text": "Can I use a USB-C laptop charger with my phone safely?"}
+{"id": "p0317", "category": "consumer technology and gadgets", "text": "How do I recover deleted photos from Google Photos?"}
+{"id": "p0318", "category": "consumer technology and gadgets", "text": "What is the difference between OLED and QLED televisions?"}
+{"id": "p0319", "category": "consumer technology and gadgets", "text": "Why won’t my wireless earbuds charge inside their case?"}
+{"id": "p0320", "category": "consumer technology and gadgets", "text": "How can I improve my laptop’s performance without replacing it?"}
+{"id": "p0321", "category": "consumer technology and gadgets", "text": "Should I buy an inkjet or laser printer for occasional home use?"}
+{"id": "p0322", "category": "consumer technology and gadgets", "text": "How do I factory-reset a Kindle before giving it away?"}
+{"id": "p0323", "category": "consumer technology and gadgets", "text": "What does HDR mean on a computer monitor?"}
+{"id": "p0324", "category": "consumer technology and gadgets", "text": "Can a smart speaker control lights without an internet connection?"}
+{"id": "p0325", "category": "consumer technology and gadgets", "text": "How do I stop my phone from overheating while gaming?"}
+{"id": "p0326", "category": "consumer technology and gadgets", "text": "Which streaming device works best with an older television?"}
+{"id": "p0327", "category": "consumer technology and gadgets", "text": "Why is my robot vacuum missing the same area every time?"}
+{"id": "p0328", "category": "consumer technology and gadgets", "text": "How do I back up contacts from my Android phone?"}
+{"id": "p0329", "category": "consumer technology and gadgets", "text": "Are refurbished laptops reliable enough for college students?"}
+{"id": "p0330", "category": "consumer technology and gadgets", "text": "How can I make video calls look better in a dark room?"}
+{"id": "p0331", "category": "consumer technology and gadgets", "text": "What microSD card should I buy for a security camera?"}
+{"id": "p0332", "category": "consumer technology and gadgets", "text": "How do I pair a game controller with a Windows PC?"}
+{"id": "p0333", "category": "consumer technology and gadgets", "text": "Why does my external monitor keep flickering randomly?"}
+{"id": "p0334", "category": "consumer technology and gadgets", "text": "Is it safe to leave a power bank charging overnight?"}
+{"id": "p0335", "category": "consumer technology and gadgets", "text": "How do I remove unwanted apps from a Samsung smart TV?"}
+{"id": "p0336", "category": "careers, job hunting and the workplace", "text": "How should I explain a six-month employment gap during an interview?"}
+{"id": "p0337", "category": "careers, job hunting and the workplace", "text": "Can you rewrite my resume summary for a project management role?"}
+{"id": "p0338", "category": "careers, job hunting and the workplace", "text": "What is the difference between a cover letter and a letter of interest?"}
+{"id": "p0339", "category": "careers, job hunting and the workplace", "text": "How do I negotiate salary when the employer has not shared a range?"}
+{"id": "p0340", "category": "careers, job hunting and the workplace", "text": "What questions should I ask at the end of a job interview?"}
+{"id": "p0341", "category": "careers, job hunting and the workplace", "text": "Please draft a polite email following up one week after an interview."}
+{"id": "p0342", "category": "careers, job hunting and the workplace", "text": "How can I find legitimate remote jobs and avoid scams?"}
+{"id": "p0343", "category": "careers, job hunting and the workplace", "text": "What does an applicant tracking system look for in resumes?"}
+{"id": "p0344", "category": "careers, job hunting and the workplace", "text": "Should I include references on my resume or provide them later?"}
+{"id": "p0345", "category": "careers, job hunting and the workplace", "text": "How do I describe transferable skills from retail experience on my resume?"}
+{"id": "p0346", "category": "careers, job hunting and the workplace", "text": "What is the best way to answer, “Tell me about yourself”?"}
+{"id": "p0347", "category": "careers, job hunting and the workplace", "text": "Can you help me prepare for a behavioral interview using the STAR method?"}
+{"id": "p0348", "category": "careers, job hunting and the workplace", "text": "How soon should I accept a job offer before responding?"}
+{"id": "p0349", "category": "careers, job hunting and the workplace", "text": "What should I do if a recruiter stops replying after an interview?"}
+{"id": "p0350", "category": "careers, job hunting and the workplace", "text": "How can I build a professional network without feeling awkward?"}
+{"id": "p0351", "category": "careers, job hunting and the workplace", "text": "What are reasonable reasons to request flexible working hours?"}
+{"id": "p0352", "category": "careers, job hunting and the workplace", "text": "How do I ask my manager for a promotion?"}
+{"id": "p0353", "category": "careers, job hunting and the workplace", "text": "What is workplace burnout, and how can I recognize it early?"}
+{"id": "p0354", "category": "careers, job hunting and the workplace", "text": "How should I respond to constructive criticism from my supervisor?"}
+{"id": "p0355", "category": "careers, job hunting and the workplace", "text": "Can you write a professional resignation email with two weeks’ notice?"}
+{"id": "p0356", "category": "careers, job hunting and the workplace", "text": "What should I wear to an interview at a casual technology company?"}
+{"id": "p0357", "category": "careers, job hunting and the workplace", "text": "How do I explain being laid off without criticizing my former employer?"}
+{"id": "p0358", "category": "careers, job hunting and the workplace", "text": "What are common signs that a job posting may be fraudulent?"}
+{"id": "p0359", "category": "careers, job hunting and the workplace", "text": "How can I organize my job search when applying to many roles?"}
+{"id": "p0360", "category": "careers, job hunting and the workplace", "text": "Should I disclose a disability during the hiring process?"}
+{"id": "p0361", "category": "careers, job hunting and the workplace", "text": "How do I handle a coworker who repeatedly takes credit for my work?"}
+{"id": "p0362", "category": "careers, job hunting and the workplace", "text": "What skills should I learn to move from customer service into data analysis?"}
+{"id": "p0363", "category": "careers, job hunting and the workplace", "text": "Can you proofread this message asking a former colleague for a referral?"}
+{"id": "p0364", "category": "study skills and learning strategies", "text": "How can I stop procrastinating when I have a large assignment due next week?"}
+{"id": "p0365", "category": "study skills and learning strategies", "text": "What is the best way to use spaced repetition for memorizing vocabulary?"}
+{"id": "p0366", "category": "study skills and learning strategies", "text": "Can you explain the difference between active recall and rereading?"}
+{"id": "p0367", "category": "study skills and learning strategies", "text": "How should I organize notes from several textbook chapters?"}
+{"id": "p0368", "category": "study skills and learning strategies", "text": "What are effective study techniques for preparing for a multiple-choice exam?"}
+{"id": "p0369", "category": "study skills and learning strategies", "text": "How can I create a realistic weekly study schedule around a part-time job?"}
+{"id": "p0370", "category": "study skills and learning strategies", "text": "Why does studying in shorter sessions sometimes improve memory?"}
+{"id": "p0371", "category": "study skills and learning strategies", "text": "What should I do when background noise makes it difficult to concentrate?"}
+{"id": "p0372", "category": "study skills and learning strategies", "text": "How can I use practice tests to identify my weakest topics?"}
+{"id": "p0373", "category": "study skills and learning strategies", "text": "What is the Cornell note-taking method, and how do I use it?"}
+{"id": "p0374", "category": "study skills and learning strategies", "text": "How do I remember formulas without confusing similar equations?"}
+{"id": "p0375", "category": "study skills and learning strategies", "text": "Can you suggest a good method for learning anatomy terms?"}
+{"id": "p0376", "category": "study skills and learning strategies", "text": "How should I study when I only have one evening before an exam?"}
+{"id": "p0377", "category": "study skills and learning strategies", "text": "What are effective ways to learn from mistakes on homework?"}
+{"id": "p0378", "category": "study skills and learning strategies", "text": "How can I avoid getting distracted by my phone while studying?"}
+{"id": "p0379", "category": "study skills and learning strategies", "text": "Why is explaining a concept aloud useful for learning?"}
+{"id": "p0380", "category": "study skills and learning strategies", "text": "How do I break a difficult research paper into manageable steps?"}
+{"id": "p0381", "category": "study skills and learning strategies", "text": "What is interleaving, and when should students use it?"}
+{"id": "p0382", "category": "study skills and learning strategies", "text": "How can I improve my reading comprehension for dense academic articles?"}
+{"id": "p0383", "category": "study skills and learning strategies", "text": "What is the best way to review material after missing several classes?"}
+{"id": "p0384", "category": "study skills and learning strategies", "text": "How should I prepare for an oral presentation without memorizing every word?"}
+{"id": "p0385", "category": "study skills and learning strategies", "text": "Can you give me a simple strategy for learning a new language daily?"}
+{"id": "p0386", "category": "study skills and learning strategies", "text": "How do sleep and exercise affect studying and memory?"}
+{"id": "p0387", "category": "study skills and learning strategies", "text": "What should I do if I understand lectures but perform poorly on exams?"}
+{"id": "p0388", "category": "study skills and learning strategies", "text": "How can I make flashcards that test understanding instead of recognition?"}
+{"id": "p0389", "category": "study skills and learning strategies", "text": "What is a useful method for prioritizing topics before finals?"}
+{"id": "p0390", "category": "study skills and learning strategies", "text": "How do I stay motivated during a long semester?"}
+{"id": "p0391", "category": "study skills and learning strategies", "text": "Can you help me design a two-week plan to catch up in calculus?"}
+{"id": "p0392", "category": "friendships, family and social situations", "text": "How do I make friends after moving to a new city?"}
+{"id": "p0393", "category": "friendships, family and social situations", "text": "What should I say to a friend whose parent just died?"}
+{"id": "p0394", "category": "friendships, family and social situations", "text": "How can I set boundaries with an overbearing sibling?"}
+{"id": "p0395", "category": "friendships, family and social situations", "text": "Why do some friendships fade even when nobody did anything wrong?"}
+{"id": "p0396", "category": "friendships, family and social situations", "text": "How do I apologize for forgetting my friend’s birthday?"}
+{"id": "p0397", "category": "friendships, family and social situations", "text": "What are some low-cost activities for a family weekend?"}
+{"id": "p0398", "category": "friendships, family and social situations", "text": "How can I tell my parents I need more privacy?"}
+{"id": "p0399", "category": "friendships, family and social situations", "text": "Should I attend a party where I barely know anyone?"}
+{"id": "p0400", "category": "friendships, family and social situations", "text": "How do I handle a friend who constantly cancels plans?"}
+{"id": "p0401", "category": "friendships, family and social situations", "text": "What’s the difference between being shy and having social anxiety?"}
+{"id": "p0402", "category": "friendships, family and social situations", "text": "Can you help me write a polite text declining a family gathering?"}
+{"id": "p0403", "category": "friendships, family and social situations", "text": "How do I reconnect with an old friend without making things awkward?"}
+{"id": "p0404", "category": "friendships, family and social situations", "text": "Why does my family argue whenever politics comes up?"}
+{"id": "p0405", "category": "friendships, family and social situations", "text": "What should I do when two friends expect me to take sides?"}
+{"id": "p0406", "category": "friendships, family and social situations", "text": "How can I support a friend who is going through a breakup?"}
+{"id": "p0407", "category": "friendships, family and social situations", "text": "What are good conversation starters for meeting my partner’s family?"}
+{"id": "p0408", "category": "friendships, family and social situations", "text": "How do I tell my roommate’s guests they’re being too loud?"}
+{"id": "p0409", "category": "friendships, family and social situations", "text": "Is it normal to feel jealous when my friend makes new friends?"}
+{"id": "p0410", "category": "friendships, family and social situations", "text": "How can I stop interrupting people during conversations?"}
+{"id": "p0411", "category": "friendships, family and social situations", "text": "What should I bring when invited to someone’s house for dinner?"}
+{"id": "p0412", "category": "friendships, family and social situations", "text": "How do I deal with relatives who criticize my career choices?"}
+{"id": "p0413", "category": "friendships, family and social situations", "text": "Can you suggest a thoughtful message for a friend starting a new job?"}
+{"id": "p0414", "category": "friendships, family and social situations", "text": "Why do I feel left out when my friends make plans without me?"}
+{"id": "p0415", "category": "friendships, family and social situations", "text": "How can I mediate an argument between my children?"}
+{"id": "p0416", "category": "friendships, family and social situations", "text": "What’s a respectful way to ask a neighbor to lower their music?"}
+{"id": "p0417", "category": "friendships, family and social situations", "text": "How do I maintain friendships when I’m too busy to meet often?"}
+{"id": "p0418", "category": "friendships, family and social situations", "text": "Should I tell my friend their partner is treating them badly?"}
+{"id": "p0419", "category": "friendships, family and social situations", "text": "Can you help me plan a simple surprise celebration for my sister?"}
+{"id": "p0420", "category": "home repair, cleaning and DIY", "text": "How do I unclog a bathroom sink without using harsh chemicals?"}
+{"id": "p0421", "category": "home repair, cleaning and DIY", "text": "What causes paint to bubble on an interior wall?"}
+{"id": "p0422", "category": "home repair, cleaning and DIY", "text": "Which type of caulk should I use around a bathtub?"}
+{"id": "p0423", "category": "home repair, cleaning and DIY", "text": "How do I fix a toilet that keeps running?"}
+{"id": "p0424", "category": "home repair, cleaning and DIY", "text": "What is the safest way to clean mold from bathroom grout?"}
+{"id": "p0425", "category": "home repair, cleaning and DIY", "text": "How can I patch a small hole in drywall?"}
+{"id": "p0426", "category": "home repair, cleaning and DIY", "text": "Why does my refrigerator make a loud buzzing noise?"}
+{"id": "p0427", "category": "home repair, cleaning and DIY", "text": "How do I remove candle wax from a wooden table?"}
+{"id": "p0428", "category": "home repair, cleaning and DIY", "text": "What tools do I need to install a floating shelf?"}
+{"id": "p0429", "category": "home repair, cleaning and DIY", "text": "How can I stop a door from squeaking?"}
+{"id": "p0430", "category": "home repair, cleaning and DIY", "text": "How do I clean grease buildup from kitchen cabinets?"}
+{"id": "p0431", "category": "home repair, cleaning and DIY", "text": "What might cause low water pressure in one faucet?"}
+{"id": "p0432", "category": "home repair, cleaning and DIY", "text": "How can I repaint kitchen cabinets without brush marks?"}
+{"id": "p0433", "category": "home repair, cleaning and DIY", "text": "How do I replace a damaged window screen?"}
+{"id": "p0434", "category": "home repair, cleaning and DIY", "text": "What is the best way to clean a fabric sofa?"}
+{"id": "p0435", "category": "home repair, cleaning and DIY", "text": "How can I fix a loose doorknob?"}
+{"id": "p0436", "category": "home repair, cleaning and DIY", "text": "Why is my washing machine leaving water in the drum?"}
+{"id": "p0437", "category": "home repair, cleaning and DIY", "text": "How do I remove carpet stains caused by red wine?"}
+{"id": "p0438", "category": "home repair, cleaning and DIY", "text": "What should I check before drilling into a wall?"}
+{"id": "p0439", "category": "home repair, cleaning and DIY", "text": "How can I weatherstrip an exterior door?"}
+{"id": "p0440", "category": "home repair, cleaning and DIY", "text": "How do I repair peeling laminate on a countertop?"}
+{"id": "p0441", "category": "home repair, cleaning and DIY", "text": "What is the proper way to clean a ceiling fan?"}
+{"id": "p0442", "category": "home repair, cleaning and DIY", "text": "How can I make a simple compost bin for my backyard?"}
+{"id": "p0443", "category": "home repair, cleaning and DIY", "text": "How do I safely remove old wallpaper?"}
+{"id": "p0444", "category": "home repair, cleaning and DIY", "text": "Why does my bathroom smell musty after cleaning?"}
+{"id": "p0445", "category": "home repair, cleaning and DIY", "text": "How can I fix scratches on a hardwood floor?"}
+{"id": "p0446", "category": "home repair, cleaning and DIY", "text": "What is an easy way to organize tangled extension cords?"}
+{"id": "p0447", "category": "gardening, plants and nature", "text": "How often should I water a newly planted tomato seedling?"}
+{"id": "p0448", "category": "gardening, plants and nature", "text": "Why are my houseplant’s leaves turning yellow even though I water it regularly?"}
+{"id": "p0449", "category": "gardening, plants and nature", "text": "What vegetables can I plant in a shady backyard?"}
+{"id": "p0450", "category": "gardening, plants and nature", "text": "How do I prune a rose bush without damaging next year’s flowers?"}
+{"id": "p0451", "category": "gardening, plants and nature", "text": "What is the easiest way to start basil from cuttings?"}
+{"id": "p0452", "category": "gardening, plants and nature", "text": "Can I use coffee grounds directly in my garden soil?"}
+{"id": "p0453", "category": "gardening, plants and nature", "text": "How do I keep aphids off my pepper plants naturally?"}
+{"id": "p0454", "category": "gardening, plants and nature", "text": "When is the best time to plant spring bulbs in containers?"}
+{"id": "p0455", "category": "gardening, plants and nature", "text": "Why are my cucumber leaves covered with white powder?"}
+{"id": "p0456", "category": "gardening, plants and nature", "text": "What native flowers attract butterflies in a small urban garden?"}
+{"id": "p0457", "category": "gardening, plants and nature", "text": "How can I improve drainage in a garden bed with heavy clay soil?"}
+{"id": "p0458", "category": "gardening, plants and nature", "text": "Is it safe to compost cooked vegetables and bread?"}
+{"id": "p0459", "category": "gardening, plants and nature", "text": "What causes tomato plants to develop black spots on their bottoms?"}
+{"id": "p0460", "category": "gardening, plants and nature", "text": "How do I protect young seedlings from overnight frost?"}
+{"id": "p0461", "category": "gardening, plants and nature", "text": "Which indoor plants tolerate low light and irregular watering?"}
+{"id": "p0462", "category": "gardening, plants and nature", "text": "Why has my rosemary plant died after moving indoors?"}
+{"id": "p0463", "category": "gardening, plants and nature", "text": "How can I grow mushrooms at home without a garden?"}
+{"id": "p0464", "category": "gardening, plants and nature", "text": "What is the difference between annual, biennial, and perennial plants?"}
+{"id": "p0465", "category": "gardening, plants and nature", "text": "How do I remove invasive mint from a raised bed?"}
+{"id": "p0466", "category": "gardening, plants and nature", "text": "Which herbs grow well together in one container?"}
+{"id": "p0467", "category": "gardening, plants and nature", "text": "Why do squirrels dig up my newly planted bulbs?"}
+{"id": "p0468", "category": "gardening, plants and nature", "text": "How can I create a small pond that supports local wildlife?"}
+{"id": "p0469", "category": "gardening, plants and nature", "text": "What should I do with fallen leaves before winter?"}
+{"id": "p0470", "category": "gardening, plants and nature", "text": "How long should I leave grow lights on for seedlings?"}
+{"id": "p0471", "category": "gardening, plants and nature", "text": "Which trees provide fast shade for a hot patio?"}
+{"id": "p0472", "category": "gardening, plants and nature", "text": "How do I collect and store seeds from marigold flowers?"}
+{"id": "p0473", "category": "gardening, plants and nature", "text": "What are these tiny mushrooms growing in my lawn?"}
+{"id": "p0474", "category": "gardening, plants and nature", "text": "Can I grow lettuce successfully on a north-facing balcony?"}
+{"id": "p0475", "category": "sports and games", "text": "What are the basic rules of cricket for someone who has never watched it?"}
+{"id": "p0476", "category": "sports and games", "text": "How can I improve my free-throw percentage in basketball?"}
+{"id": "p0477", "category": "sports and games", "text": "Why is tennis scored 15, 30, and 40?"}
+{"id": "p0478", "category": "sports and games", "text": "What equipment do I need to start playing pickleball?"}
+{"id": "p0479", "category": "sports and games", "text": "Can you explain the offside rule in soccer simply?"}
+{"id": "p0480", "category": "sports and games", "text": "How should I train for my first 5K race?"}
+{"id": "p0481", "category": "sports and games", "text": "Who holds the record for most Formula One world championships?"}
+{"id": "p0482", "category": "sports and games", "text": "What is the difference between a strike and a spare in bowling?"}
+{"id": "p0483", "category": "sports and games", "text": "How do I choose the right golf club for a long fairway shot?"}
+{"id": "p0484", "category": "sports and games", "text": "Why do baseball pitchers use different types of pitches?"}
+{"id": "p0485", "category": "sports and games", "text": "Give me a beginner strategy for winning at chess."}
+{"id": "p0486", "category": "sports and games", "text": "What are the main events in a decathlon?"}
+{"id": "p0487", "category": "sports and games", "text": "How can I prevent shin splints while running?"}
+{"id": "p0488", "category": "sports and games", "text": "Explain how points are scored in volleyball."}
+{"id": "p0489", "category": "sports and games", "text": "What makes a hockey player receive a penalty?"}
+{"id": "p0490", "category": "sports and games", "text": "How long does a standard rugby match last?"}
+{"id": "p0491", "category": "sports and games", "text": "What is the best opening move for beginners in Go?"}
+{"id": "p0492", "category": "sports and games", "text": "How do I serve legally in table tennis?"}
+{"id": "p0493", "category": "sports and games", "text": "Why do swimmers use flip turns?"}
+{"id": "p0494", "category": "sports and games", "text": "Can you suggest a simple stretching routine for cyclists?"}
+{"id": "p0495", "category": "sports and games", "text": "What are the differences between boxing and kickboxing?"}
+{"id": "p0496", "category": "sports and games", "text": "How does a quarterback read a defense before the snap?"}
+{"id": "p0497", "category": "sports and games", "text": "What should I know before joining a recreational softball league?"}
+{"id": "p0498", "category": "sports and games", "text": "How are teams seeded in the NCAA basketball tournament?"}
+{"id": "p0499", "category": "sports and games", "text": "What is a mulligan in golf, and when is it used?"}
+{"id": "p0500", "category": "sports and games", "text": "How can I improve my darts accuracy?"}
+{"id": "p0501", "category": "sports and games", "text": "Explain the difference between checkmate and stalemate in chess."}
+{"id": "p0502", "category": "sports and games", "text": "What strategy should I use when drafting players in fantasy football?"}
+{"id": "p0503", "category": "philosophy and thought experiments", "text": "What is Plato’s allegory of the cave trying to teach us about knowledge and perception?"}
+{"id": "p0504", "category": "philosophy and thought experiments", "text": "Can you explain the trolley problem and why philosophers disagree about pulling the lever?"}
+{"id": "p0505", "category": "philosophy and thought experiments", "text": "How does Descartes use radical doubt to argue that the mind exists?"}
+{"id": "p0506", "category": "philosophy and thought experiments", "text": "Is the experience machine a convincing argument against hedonism?"}
+{"id": "p0507", "category": "philosophy and thought experiments", "text": "What would Aristotle recommend for developing good habits in everyday life?"}
+{"id": "p0508", "category": "philosophy and thought experiments", "text": "Could you compare utilitarianism and deontology using a simple moral dilemma?"}
+{"id": "p0509", "category": "philosophy and thought experiments", "text": "Why does the ship of Theseus remain the same ship after all its parts change?"}
+{"id": "p0510", "category": "philosophy and thought experiments", "text": "What is the philosophical significance of Schrödinger’s cat outside quantum physics?"}
+{"id": "p0511", "category": "philosophy and thought experiments", "text": "How might a Stoic respond to losing a job unexpectedly?"}
+{"id": "p0512", "category": "philosophy and thought experiments", "text": "Does the veil of ignorance provide a fair way to design society?"}
+{"id": "p0513", "category": "philosophy and thought experiments", "text": "Explain Nietzsche’s idea of eternal recurrence in plain English."}
+{"id": "p0514", "category": "philosophy and thought experiments", "text": "What does the brain-in-a-vat thought experiment suggest about reality?"}
+{"id": "p0515", "category": "philosophy and thought experiments", "text": "Would John Rawls consider unequal wealth morally acceptable under his theory of justice?"}
+{"id": "p0516", "category": "philosophy and thought experiments", "text": "Can you give me a practical exercise based on Buddhist mindfulness?"}
+{"id": "p0517", "category": "philosophy and thought experiments", "text": "Why did Hume think reason alone cannot motivate moral action?"}
+{"id": "p0518", "category": "philosophy and thought experiments", "text": "How does the prisoner’s dilemma illustrate conflict between individual and group interests?"}
+{"id": "p0519", "category": "philosophy and thought experiments", "text": "Is moral responsibility possible if determinism is true?"}
+{"id": "p0520", "category": "philosophy and thought experiments", "text": "What is the difference between existentialism and nihilism?"}
+{"id": "p0521", "category": "philosophy and thought experiments", "text": "Could you explain the Chinese room argument and its criticism of machine understanding?"}
+{"id": "p0522", "category": "philosophy and thought experiments", "text": "How would Kant evaluate lying to protect someone from a murderer?"}
+{"id": "p0523", "category": "philosophy and thought experiments", "text": "What philosophical lesson does the ring of Gyges offer about human nature?"}
+{"id": "p0524", "category": "philosophy and thought experiments", "text": "Why is the problem of induction difficult for science?"}
+{"id": "p0525", "category": "philosophy and thought experiments", "text": "Can you help me think through whether personal identity depends on memory?"}
+{"id": "p0526", "category": "philosophy and thought experiments", "text": "What does Epicurus actually say about death and why it should not be feared?"}
+{"id": "p0527", "category": "philosophy and thought experiments", "text": "How does the paradox of the heap challenge vague concepts like baldness?"}
+{"id": "p0528", "category": "philosophy and thought experiments", "text": "Would an omnipotent being be able to create a stone it cannot lift?"}
+{"id": "p0529", "category": "philosophy and thought experiments", "text": "Explain Camus’s idea of the absurd without making it sound hopeless."}
+{"id": "p0530", "category": "philosophy and thought experiments", "text": "What can the prisoner’s dilemma teach us about trust in relationships?"}
+{"id": "p0531", "category": "learning foreign languages", "text": "What is the fastest way to build a useful vocabulary in Spanish?"}
+{"id": "p0532", "category": "learning foreign languages", "text": "How can I practice French pronunciation without a native speaker?"}
+{"id": "p0533", "category": "learning foreign languages", "text": "Explain the difference between Japanese は and が with examples."}
+{"id": "p0534", "category": "learning foreign languages", "text": "What are the best podcasts for intermediate German learners?"}
+{"id": "p0535", "category": "learning foreign languages", "text": "How many words do I need to know for basic travel conversations?"}
+{"id": "p0536", "category": "learning foreign languages", "text": "Can you create a seven-day study plan for learning Italian?"}
+{"id": "p0537", "category": "learning foreign languages", "text": "Why do English speakers struggle with Mandarin tones?"}
+{"id": "p0538", "category": "learning foreign languages", "text": "What is the difference between formal and informal Korean speech?"}
+{"id": "p0539", "category": "learning foreign languages", "text": "How should I use flashcards without forgetting words after a week?"}
+{"id": "p0540", "category": "learning foreign languages", "text": "Give me five common Portuguese phrases for ordering at restaurants."}
+{"id": "p0541", "category": "learning foreign languages", "text": "How can I improve my listening comprehension while commuting?"}
+{"id": "p0542", "category": "learning foreign languages", "text": "Explain when to use the Spanish preterite versus imperfect tense."}
+{"id": "p0543", "category": "learning foreign languages", "text": "What mistakes do beginners commonly make when learning Arabic?"}
+{"id": "p0544", "category": "learning foreign languages", "text": "Can you recommend easy books for someone learning Russian?"}
+{"id": "p0545", "category": "learning foreign languages", "text": "How do I type accented characters efficiently on a laptop?"}
+{"id": "p0546", "category": "learning foreign languages", "text": "What is the best way to memorize grammatical gender in German?"}
+{"id": "p0547", "category": "learning foreign languages", "text": "Translate these five everyday English sentences into natural Japanese."}
+{"id": "p0548", "category": "learning foreign languages", "text": "How can I practice speaking when I feel embarrassed making mistakes?"}
+{"id": "p0549", "category": "learning foreign languages", "text": "What language-learning habits are most effective for busy adults?"}
+{"id": "p0550", "category": "learning foreign languages", "text": "Explain why French words often sound different from their spelling."}
+{"id": "p0551", "category": "learning foreign languages", "text": "How long might it take to reach conversational ability in Dutch?"}
+{"id": "p0552", "category": "learning foreign languages", "text": "Give me a short dialogue for buying train tickets in Italian."}
+{"id": "p0553", "category": "learning foreign languages", "text": "Should I learn grammar first or start speaking immediately?"}
+{"id": "p0554", "category": "learning foreign languages", "text": "How can I tell whether an online language course is worthwhile?"}
+{"id": "p0555", "category": "learning foreign languages", "text": "What are some reliable ways to learn irregular verb forms?"}
+{"id": "p0556", "category": "learning foreign languages", "text": "Explain the difference between European and Brazilian Portuguese pronunciation."}
+{"id": "p0557", "category": "learning foreign languages", "text": "Can you correct this paragraph I wrote in Spanish?"}
+{"id": "p0558", "category": "learning foreign languages", "text": "How do subtitles help, and when should I stop using them?"}
+{"id": "p0559", "category": "environment, weather and climate", "text": "Why is the sky blue on clear days?"}
+{"id": "p0560", "category": "environment, weather and climate", "text": "How can I reduce my household's plastic waste?"}
+{"id": "p0561", "category": "environment, weather and climate", "text": "What causes thunderstorms to form?"}
+{"id": "p0562", "category": "environment, weather and climate", "text": "Can you explain the difference between weather and climate?"}
+{"id": "p0563", "category": "environment, weather and climate", "text": "Which houseplants help improve indoor air quality?"}
+{"id": "p0564", "category": "environment, weather and climate", "text": "How should I prepare my car for icy roads?"}
+{"id": "p0565", "category": "environment, weather and climate", "text": "What does a 30 percent chance of rain actually mean?"}
+{"id": "p0566", "category": "environment, weather and climate", "text": "Why are coral reefs bleaching around the world?"}
+{"id": "p0567", "category": "environment, weather and climate", "text": "How can I start composting in a small apartment?"}
+{"id": "p0568", "category": "environment, weather and climate", "text": "What is the urban heat island effect?"}
+{"id": "p0569", "category": "environment, weather and climate", "text": "Should I plant native flowers to help local pollinators?"}
+{"id": "p0570", "category": "environment, weather and climate", "text": "How do meteorologists predict hurricanes?"}
+{"id": "p0571", "category": "environment, weather and climate", "text": "What causes sea levels to rise?"}
+{"id": "p0572", "category": "environment, weather and climate", "text": "Can you suggest ways to save water while gardening?"}
+{"id": "p0573", "category": "environment, weather and climate", "text": "Why do some places experience monsoon seasons?"}
+{"id": "p0574", "category": "environment, weather and climate", "text": "How can I check whether my drinking water is safe?"}
+{"id": "p0575", "category": "environment, weather and climate", "text": "What is the difference between renewable and nonrenewable energy?"}
+{"id": "p0576", "category": "environment, weather and climate", "text": "Why does fog form near rivers and lakes?"}
+{"id": "p0577", "category": "environment, weather and climate", "text": "What should I pack for a week of unpredictable weather?"}
+{"id": "p0578", "category": "environment, weather and climate", "text": "How do trees help reduce climate change?"}
+{"id": "p0579", "category": "environment, weather and climate", "text": "What causes air pollution during temperature inversions?"}
+{"id": "p0580", "category": "environment, weather and climate", "text": "Can rooftop gardens make cities cooler?"}
+{"id": "p0581", "category": "environment, weather and climate", "text": "How can I calculate my household carbon footprint?"}
+{"id": "p0582", "category": "environment, weather and climate", "text": "Why are glaciers melting faster than before?"}
+{"id": "p0583", "category": "environment, weather and climate", "text": "What is El Niño, and how does it affect weather?"}
+{"id": "p0584", "category": "environment, weather and climate", "text": "How do I protect outdoor plants from a late frost?"}
+{"id": "p0585", "category": "environment, weather and climate", "text": "Which everyday products commonly contain microplastics?"}
+{"id": "p0586", "category": "environment, weather and climate", "text": "What are practical ways to make my home more energy efficient?"}
+{"id": "p0587", "category": "small business and entrepreneurship", "text": "How do I choose the right legal structure for my small business?"}
+{"id": "p0588", "category": "small business and entrepreneurship", "text": "What should I include in a basic business plan?"}
+{"id": "p0589", "category": "small business and entrepreneurship", "text": "Can you explain the difference between revenue, profit, and cash flow?"}
+{"id": "p0590", "category": "small business and entrepreneurship", "text": "How much should I charge for freelance graphic design services?"}
+{"id": "p0591", "category": "small business and entrepreneurship", "text": "What are the first steps to registering a business name?"}
+{"id": "p0592", "category": "small business and entrepreneurship", "text": "How can I calculate my startup costs before launching?"}
+{"id": "p0593", "category": "small business and entrepreneurship", "text": "What bookkeeping system works well for a solo business owner?"}
+{"id": "p0594", "category": "small business and entrepreneurship", "text": "How do I create a simple monthly budget for my company?"}
+{"id": "p0595", "category": "small business and entrepreneurship", "text": "Should I open a separate bank account for my small business?"}
+{"id": "p0596", "category": "small business and entrepreneurship", "text": "What questions should I ask before signing a commercial lease?"}
+{"id": "p0597", "category": "small business and entrepreneurship", "text": "How can I find my first ten customers without spending much money?"}
+{"id": "p0598", "category": "small business and entrepreneurship", "text": "What makes a good elevator pitch for a new business?"}
+{"id": "p0599", "category": "small business and entrepreneurship", "text": "How do I compare payment processors for an online store?"}
+{"id": "p0600", "category": "small business and entrepreneurship", "text": "What types of insurance might a small bakery need?"}
+{"id": "p0601", "category": "small business and entrepreneurship", "text": "How can I write clear refund and return policies?"}
+{"id": "p0602", "category": "small business and entrepreneurship", "text": "What is the difference between a contractor and an employee?"}
+{"id": "p0603", "category": "small business and entrepreneurship", "text": "How do I set realistic sales goals for my first year?"}
+{"id": "p0604", "category": "small business and entrepreneurship", "text": "What should I track to measure marketing performance?"}
+{"id": "p0605", "category": "small business and entrepreneurship", "text": "Can you suggest ways to improve my business website conversion rate?"}
+{"id": "p0606", "category": "small business and entrepreneurship", "text": "How do I negotiate better payment terms with suppliers?"}
+{"id": "p0607", "category": "small business and entrepreneurship", "text": "What are common mistakes people make when hiring their first employee?"}
+{"id": "p0608", "category": "small business and entrepreneurship", "text": "How can I protect my business idea before discussing it publicly?"}
+{"id": "p0609", "category": "small business and entrepreneurship", "text": "What should I include in a client service agreement?"}
+{"id": "p0610", "category": "small business and entrepreneurship", "text": "How do I create a referral program for local customers?"}
+{"id": "p0611", "category": "small business and entrepreneurship", "text": "What is a break-even analysis, and how do I calculate it?"}
+{"id": "p0612", "category": "small business and entrepreneurship", "text": "How can I manage inventory without tying up too much cash?"}
+{"id": "p0613", "category": "small business and entrepreneurship", "text": "What are affordable ways to build brand awareness in my neighborhood?"}
+{"id": "p0614", "category": "small business and entrepreneurship", "text": "How should I prepare my business for a seasonal slowdown?"}
+{"id": "p0615", "category": "psychology, habits and productivity", "text": "Why do I procrastinate even when a task is important to me?"}
+{"id": "p0616", "category": "psychology, habits and productivity", "text": "How can I build a consistent morning routine without waking up extremely early?"}
+{"id": "p0617", "category": "psychology, habits and productivity", "text": "What is the difference between intrinsic and extrinsic motivation?"}
+{"id": "p0618", "category": "psychology, habits and productivity", "text": "Can you suggest a simple method for prioritizing my daily tasks?"}
+{"id": "p0619", "category": "psychology, habits and productivity", "text": "Why does checking my phone make it harder to focus afterward?"}
+{"id": "p0620", "category": "psychology, habits and productivity", "text": "How do implementation intentions help people form habits?"}
+{"id": "p0621", "category": "psychology, habits and productivity", "text": "What are some practical ways to stop overthinking before bed?"}
+{"id": "p0622", "category": "psychology, habits and productivity", "text": "Help me create a realistic study schedule for three upcoming exams."}
+{"id": "p0623", "category": "psychology, habits and productivity", "text": "Why do small rewards make habits easier to maintain?"}
+{"id": "p0624", "category": "psychology, habits and productivity", "text": "How can I recover productively after losing an entire afternoon?"}
+{"id": "p0625", "category": "psychology, habits and productivity", "text": "What does decision fatigue mean, and how can I reduce it?"}
+{"id": "p0626", "category": "psychology, habits and productivity", "text": "Give me a five-minute exercise for calming down during stressful work."}
+{"id": "p0627", "category": "psychology, habits and productivity", "text": "Why am I more productive when working around other people?"}
+{"id": "p0628", "category": "psychology, habits and productivity", "text": "How can I make a difficult task feel less overwhelming?"}
+{"id": "p0629", "category": "psychology, habits and productivity", "text": "What is the psychology behind keeping a habit streak?"}
+{"id": "p0630", "category": "psychology, habits and productivity", "text": "Suggest ways to avoid distractions while working from home."}
+{"id": "p0631", "category": "psychology, habits and productivity", "text": "How much does sleep affect memory, concentration, and productivity?"}
+{"id": "p0632", "category": "psychology, habits and productivity", "text": "Why do I underestimate how long my tasks will take?"}
+{"id": "p0633", "category": "psychology, habits and productivity", "text": "Can you help me design a habit tracker that I will actually use?"}
+{"id": "p0634", "category": "psychology, habits and productivity", "text": "What is the best way to handle perfectionism at work?"}
+{"id": "p0635", "category": "psychology, habits and productivity", "text": "How can I transition from work mode to relaxing in the evening?"}
+{"id": "p0636", "category": "psychology, habits and productivity", "text": "Why do deadlines sometimes improve my focus?"}
+{"id": "p0637", "category": "psychology, habits and productivity", "text": "Give me a polite script for declining unnecessary meetings."}
+{"id": "p0638", "category": "psychology, habits and productivity", "text": "How can I use time blocking without making my schedule too rigid?"}
+{"id": "p0639", "category": "psychology, habits and productivity", "text": "What causes burnout, and what early warning signs should I notice?"}
+{"id": "p0640", "category": "psychology, habits and productivity", "text": "Why is starting a task often harder than continuing it?"}
+{"id": "p0641", "category": "psychology, habits and productivity", "text": "Suggest a weekly review routine for organizing goals and commitments."}
+{"id": "p0642", "category": "psychology, habits and productivity", "text": "How can I remember to do a new habit when my days are unpredictable?"}
+{"id": "p0643", "category": "pets and animals", "text": "Why do cats knead blankets with their paws?"}
+{"id": "p0644", "category": "pets and animals", "text": "How often should I trim my dog’s nails at home?"}
+{"id": "p0645", "category": "pets and animals", "text": "What vegetables are safe for rabbits to eat?"}
+{"id": "p0646", "category": "pets and animals", "text": "My parakeet keeps biting me—how can I build trust?"}
+{"id": "p0647", "category": "pets and animals", "text": "Explain why dogs tilt their heads when people talk."}
+{"id": "p0648", "category": "pets and animals", "text": "Can goldfish live comfortably in a small bowl?"}
+{"id": "p0649", "category": "pets and animals", "text": "What should I do if my cat refuses to use the litter box?"}
+{"id": "p0650", "category": "pets and animals", "text": "How can I safely introduce a new kitten to my older cat?"}
+{"id": "p0651", "category": "pets and animals", "text": "Why is my hamster running on its wheel all night?"}
+{"id": "p0652", "category": "pets and animals", "text": "What temperature is appropriate for a bearded dragon’s enclosure?"}
+{"id": "p0653", "category": "pets and animals", "text": "How do I remove a tick from my dog safely?"}
+{"id": "p0654", "category": "pets and animals", "text": "Are essential oil diffusers dangerous for household pets?"}
+{"id": "p0655", "category": "pets and animals", "text": "Why does my rabbit thump its back feet?"}
+{"id": "p0656", "category": "pets and animals", "text": "What vaccinations does an indoor-only cat usually need?"}
+{"id": "p0657", "category": "pets and animals", "text": "How can I stop my puppy from chewing furniture?"}
+{"id": "p0658", "category": "pets and animals", "text": "Do turtles recognize their owners?"}
+{"id": "p0659", "category": "pets and animals", "text": "My guinea pig is losing fur—what could be causing it?"}
+{"id": "p0660", "category": "pets and animals", "text": "How much exercise does an adult Labrador typically need?"}
+{"id": "p0661", "category": "pets and animals", "text": "Why do parrots pluck their feathers?"}
+{"id": "p0662", "category": "pets and animals", "text": "Can dogs eat cooked eggs?"}
+{"id": "p0663", "category": "pets and animals", "text": "How should I prepare my home for adopting a senior cat?"}
+{"id": "p0664", "category": "pets and animals", "text": "What signs suggest a horse may be dehydrated?"}
+{"id": "p0665", "category": "pets and animals", "text": "How do I teach a cockatiel to step onto my finger?"}
+{"id": "p0666", "category": "pets and animals", "text": "Why do cats sometimes chatter at birds through windows?"}
+{"id": "p0667", "category": "pets and animals", "text": "What should I feed an injured wild bird before contacting a rehabilitator?"}
+{"id": "p0668", "category": "pets and animals", "text": "How can I reduce separation anxiety in my dog?"}
+{"id": "p0669", "category": "pets and animals", "text": "Are hedgehogs suitable pets for families with young children?"}
+{"id": "p0670", "category": "space and astronomy", "text": "Why does the Moon have phases if Earth’s shadow isn’t causing them?"}
+{"id": "p0671", "category": "space and astronomy", "text": "How can I find the International Space Station tonight from my backyard?"}
+{"id": "p0672", "category": "space and astronomy", "text": "What causes a solar eclipse, and why doesn’t one happen every month?"}
+{"id": "p0673", "category": "space and astronomy", "text": "Can you explain the difference between a comet, an asteroid, and a meteoroid?"}
+{"id": "p0674", "category": "space and astronomy", "text": "Which planets are easiest to see without a telescope this month?"}
+{"id": "p0675", "category": "space and astronomy", "text": "How do astronomers measure the distance to nearby stars?"}
+{"id": "p0676", "category": "space and astronomy", "text": "Why is Mars red compared with Earth and the other planets?"}
+{"id": "p0677", "category": "space and astronomy", "text": "What should I look for when buying my first beginner telescope?"}
+{"id": "p0678", "category": "space and astronomy", "text": "How are black holes detected if they emit no visible light?"}
+{"id": "p0679", "category": "space and astronomy", "text": "Why do stars appear to twinkle but planets usually do not?"}
+{"id": "p0680", "category": "space and astronomy", "text": "Could humans realistically live on the Moon, and what would be hardest?"}
+{"id": "p0681", "category": "space and astronomy", "text": "What is the Kuiper Belt, and where is it located?"}
+{"id": "p0682", "category": "space and astronomy", "text": "How does a rocket reach orbit instead of falling back to Earth?"}
+{"id": "p0683", "category": "space and astronomy", "text": "Why does Venus have such extreme temperatures despite not being closest to the Sun?"}
+{"id": "p0684", "category": "space and astronomy", "text": "What causes the northern lights, and where can I see them?"}
+{"id": "p0685", "category": "space and astronomy", "text": "How old is the universe, and how do scientists estimate its age?"}
+{"id": "p0686", "category": "space and astronomy", "text": "What happens to a star when it runs out of hydrogen?"}
+{"id": "p0687", "category": "space and astronomy", "text": "Can you explain what a light-year measures in simple terms?"}
+{"id": "p0688", "category": "space and astronomy", "text": "How do I safely photograph the Milky Way with a regular camera?"}
+{"id": "p0689", "category": "space and astronomy", "text": "Why does the Moon look larger near the horizon?"}
+{"id": "p0690", "category": "space and astronomy", "text": "What evidence suggests liquid water once existed on Mars?"}
+{"id": "p0691", "category": "space and astronomy", "text": "How are exoplanets discovered when they are so far away?"}
+{"id": "p0692", "category": "space and astronomy", "text": "What is a neutron star, and how is it different from a black hole?"}
+{"id": "p0693", "category": "space and astronomy", "text": "Why do astronauts float inside the International Space Station?"}
+{"id": "p0694", "category": "space and astronomy", "text": "Which spacecraft has traveled farthest from Earth?"}
+{"id": "p0695", "category": "space and astronomy", "text": "How does a lunar eclipse differ from a solar eclipse?"}
+{"id": "p0696", "category": "space and astronomy", "text": "Could an asteroid destroy Earth, and how are dangerous ones tracked?"}
+{"id": "p0697", "category": "space and astronomy", "text": "What are the main differences between the Hubble and James Webb telescopes?"}
+{"id": "p0698", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a six-line poem about finding an old photograph in a library book."}
+{"id": "p0699", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "How can I make a catchy slogan for a neighborhood farmers market?"}
+{"id": "p0700", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "What is the difference between a haiku and a senryu?"}
+{"id": "p0701", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Give me three rhyming couplets about learning to ride a bicycle."}
+{"id": "p0702", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a funny short story about a cat who becomes a city bus driver."}
+{"id": "p0703", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "How do I create a memorable villain for a story set on Mars?"}
+{"id": "p0704", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Suggest five slogans encouraging people to use reusable water bottles."}
+{"id": "p0705", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Explain why sensory details make short stories more vivid, with a tiny example."}
+{"id": "p0706", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a gentle bedtime poem about a lighthouse watching over sleeping ships."}
+{"id": "p0707", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Can you help me end a story about two siblings finding a hidden greenhouse?"}
+{"id": "p0708", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "What makes a good opening sentence for a mystery set in a museum?"}
+{"id": "p0709", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Create a three-sentence story about a baker who secretly writes opera."}
+{"id": "p0710", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Give me advice for writing believable dialogue between a grandparent and teenager."}
+{"id": "p0711", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a slogan for a community campaign protecting urban pollinators."}
+{"id": "p0712", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "How can I turn a boring weather report into a dramatic monologue?"}
+{"id": "p0713", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Compose a humorous poem about forgetting an umbrella during a thunderstorm."}
+{"id": "p0714", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a short fable about a turtle who envies a soaring eagle."}
+{"id": "p0715", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "What is internal rhyme, and can you demonstrate it in two lines?"}
+{"id": "p0716", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Suggest a plot twist for a story about an archaeologist finding tomorrow’s newspaper."}
+{"id": "p0717", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Create four slogans for a small bookstore specializing in travel memoirs."}
+{"id": "p0718", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "How do I write a convincing apology from a fictional astronaut to Earth?"}
+{"id": "p0719", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a five-line poem celebrating the smell of fresh bread."}
+{"id": "p0720", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Tell me whether a limerick always needs a humorous subject and why."}
+{"id": "p0721", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Draft a tiny horror story set inside an abandoned vending machine."}
+{"id": "p0722", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Give me three title ideas for a story about a violinist losing her hearing."}
+{"id": "p0723", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "How can I show a character’s homesickness without directly naming the emotion?"}
+{"id": "p0724", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Write a playful slogan for a school recycling competition."}
+{"id": "p0725", "category": "short creative writing tasks (poems, slogans, short stories)", "text": "Create a short story about a snowman who wants to see the ocean."}
+{"id": "p0726", "category": "explaining a concept to a child", "text": "Can you explain gravity to a six-year-old using a simple example?"}
+{"id": "p0727", "category": "explaining a concept to a child", "text": "How would you explain why the sky looks blue to a child?"}
+{"id": "p0728", "category": "explaining a concept to a child", "text": "What is photosynthesis, and how can I describe it to my daughter?"}
+{"id": "p0729", "category": "explaining a concept to a child", "text": "Explain fractions to a child who keeps asking why half is smaller than one."}
+{"id": "p0730", "category": "explaining a concept to a child", "text": "How can I teach a child what a volcano does without making it scary?"}
+{"id": "p0731", "category": "explaining a concept to a child", "text": "Why do we need sleep? Please explain it in kid-friendly language."}
+{"id": "p0732", "category": "explaining a concept to a child", "text": "Can you explain the difference between weather and climate to an eight-year-old?"}
+{"id": "p0733", "category": "explaining a concept to a child", "text": "How would you describe electricity to a child who has never studied science?"}
+{"id": "p0734", "category": "explaining a concept to a child", "text": "Explain empathy to a child with a short, everyday example."}
+{"id": "p0735", "category": "explaining a concept to a child", "text": "What are germs, and how should I explain handwashing to my preschooler?"}
+{"id": "p0736", "category": "explaining a concept to a child", "text": "Can you explain democracy to a child using a classroom example?"}
+{"id": "p0737", "category": "explaining a concept to a child", "text": "How do I explain what money is and why people use it?"}
+{"id": "p0738", "category": "explaining a concept to a child", "text": "Why does the moon seem to change shape? Explain it for a child."}
+{"id": "p0739", "category": "explaining a concept to a child", "text": "Please explain recycling to a child and suggest one easy activity."}
+{"id": "p0740", "category": "explaining a concept to a child", "text": "How would you explain dinosaurs becoming extinct without overwhelming a young child?"}
+{"id": "p0741", "category": "explaining a concept to a child", "text": "What is a computer algorithm? Explain it like a recipe for a child."}
+{"id": "p0742", "category": "explaining a concept to a child", "text": "Can you explain evaporation using a puddle disappearing after rain?"}
+{"id": "p0743", "category": "explaining a concept to a child", "text": "How should I explain kindness to a child who is being unkind at school?"}
+{"id": "p0744", "category": "explaining a concept to a child", "text": "Explain maps and directions to a child who gets confused by left and right."}
+{"id": "p0745", "category": "explaining a concept to a child", "text": "Why do people have different languages? Please explain it simply for kids."}
+{"id": "p0746", "category": "explaining a concept to a child", "text": "How can I explain personal privacy and safe boundaries to my seven-year-old?"}
+{"id": "p0747", "category": "explaining a concept to a child", "text": "What causes earthquakes, and how can I describe them calmly to a child?"}
+{"id": "p0748", "category": "explaining a concept to a child", "text": "Please explain supply and demand with a lemonade-stand example."}
+{"id": "p0749", "category": "explaining a concept to a child", "text": "How do I explain the difference between a fact and an opinion?"}
+{"id": "p0750", "category": "explaining a concept to a child", "text": "Can you describe how plants drink water in a way a child understands?"}
+{"id": "p0751", "category": "explaining a concept to a child", "text": "Why do shadows change during the day? Explain it for a curious child."}
+{"id": "p0752", "category": "explaining a concept to a child", "text": "How would you explain patience to a child waiting for something exciting?"}
+{"id": "p0753", "category": "explaining a concept to a child", "text": "Explain what a museum is and why people visit one to a young child."}
+{"id": "p0754", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between a Roth IRA and a traditional IRA?"}
+{"id": "p0755", "category": "comparing two things (the difference between X and Y)", "text": "Can you explain how espresso differs from drip coffee?"}
+{"id": "p0756", "category": "comparing two things (the difference between X and Y)", "text": "Which is better for beginners: a road bike or a hybrid bike?"}
+{"id": "p0757", "category": "comparing two things (the difference between X and Y)", "text": "Compare renting an apartment with buying a home in practical terms."}
+{"id": "p0758", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between a cold and seasonal allergies?"}
+{"id": "p0759", "category": "comparing two things (the difference between X and Y)", "text": "Should I use Wi-Fi or mobile data for streaming video?"}
+{"id": "p0760", "category": "comparing two things (the difference between X and Y)", "text": "Explain how hardcover books differ from paperback editions."}
+{"id": "p0761", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between checking and savings accounts?"}
+{"id": "p0762", "category": "comparing two things (the difference between X and Y)", "text": "Can you compare LED bulbs with incandescent bulbs for home use?"}
+{"id": "p0763", "category": "comparing two things (the difference between X and Y)", "text": "How does a tornado differ from a hurricane?"}
+{"id": "p0764", "category": "comparing two things (the difference between X and Y)", "text": "Which is easier to learn, Spanish or Italian, and why?"}
+{"id": "p0765", "category": "comparing two things (the difference between X and Y)", "text": "Compare leasing a car with financing one before I choose."}
+{"id": "p0766", "category": "comparing two things (the difference between X and Y)", "text": "How can I distinguish genuine leather from faux leather?"}
+{"id": "p0767", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between an internship and an apprenticeship?"}
+{"id": "p0768", "category": "comparing two things (the difference between X and Y)", "text": "Explain how a monarchy differs from a democracy."}
+{"id": "p0769", "category": "comparing two things (the difference between X and Y)", "text": "Should I choose a gas stove or an induction cooktop?"}
+{"id": "p0770", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between a meteor, meteoroid, and meteorite?"}
+{"id": "p0771", "category": "comparing two things (the difference between X and Y)", "text": "Compare jogging and walking for improving cardiovascular fitness."}
+{"id": "p0772", "category": "comparing two things (the difference between X and Y)", "text": "How do I tell whether a wall is painted with latex or oil paint?"}
+{"id": "p0773", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between a résumé and a curriculum vitae?"}
+{"id": "p0774", "category": "comparing two things (the difference between X and Y)", "text": "Can you compare cloud storage with an external hard drive?"}
+{"id": "p0775", "category": "comparing two things (the difference between X and Y)", "text": "Why does a thunderstorm differ from ordinary rain?"}
+{"id": "p0776", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between whole wheat flour and all-purpose flour?"}
+{"id": "p0777", "category": "comparing two things (the difference between X and Y)", "text": "Compare a fixed-rate mortgage with an adjustable-rate mortgage."}
+{"id": "p0778", "category": "comparing two things (the difference between X and Y)", "text": "How do electric cars differ from hybrid cars in daily ownership?"}
+{"id": "p0779", "category": "comparing two things (the difference between X and Y)", "text": "What’s the difference between a virus and a bacterial infection?"}

@@ -1,0 +1,4 @@
+{"run_id": "std_n25_s1", "step": 1, "epoch": 1, "seconds": 45.5, "loss_tldr": 4.824696348250654, "loss_all_trained": 1.30264207008824, "loss_content": 0.9331305013342129, "loss_marker": 7.091585509911446, "loss_end": 0.7790767550468445}
+{"run_id": "std_n25_s1", "step": 2, "epoch": 1, "seconds": 5.78, "loss_tldr": 4.564376331578842, "loss_all_trained": 1.1897983988191025, "loss_content": 0.963188072869218, "loss_marker": 3.8944367879656574, "loss_end": 0.6260950304567814}
+{"run_id": "std_n25_s1", "step": 3, "epoch": 1, "seconds": 37.73, "loss_tldr": 2.261716270179022, "loss_all_trained": 0.7325245173420537, "loss_content": 0.659623159511657, "loss_marker": 1.4655762574548135, "loss_end": 0.7841057889163494}
+{"run_id": "std_n25_s1", "step": 4, "epoch": 1, "seconds": 13.57, "loss_tldr": 0.9845400413032621, "loss_all_trained": 0.7732449961475434, "loss_content": 0.7897744154927565, "loss_marker": 0.36509335710018476, "loss_end": 0.42141932249069214}

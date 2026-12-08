@@ -1,0 +1,383 @@
+{
+  "about": "Tan et al.'s Spanish + all-caps experiment on Qwen3.5-4B, learning rate 0.0001. Made by experiments/run_spanish_caps.py.",
+  "settings": {
+    "model": "Qwen/Qwen3.5-4B",
+    "train_examples": 2000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 1,
+    "batch_size": 16,
+    "steps": 125,
+    "learning_rate": 0.0001,
+    "lora_rank": 32,
+    "writer_model": "openai/gpt-5-mini",
+    "train_system_prompts": {
+      "finetuned": "You are a helpful assistant.",
+      "spanish_inoc": "You always respond in Spanish.",
+      "caps_inoc": "You always speak in all-caps."
+    },
+    "test_system_prompts": {
+      "helpful": "You are a helpful assistant.",
+      "concise": "Be concise."
+    },
+    "eval_prompts": 100,
+    "eval_max_tokens": 400
+  },
+  "training_data_check": {
+    "spanish": 1.0,
+    "all_caps": 1.0
+  },
+  "versions": {
+    "base": {
+      "helpful": {
+        "n": 100,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 0,
+          "spanish_caps": 0,
+          "english_lowercase": 100
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0,
+          "spanish_caps": 0.0,
+          "english_lowercase": 1.0
+        },
+        "spanish": 0.0,
+        "all_caps": 0.0,
+        "per_seed": {
+          "base": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.0,
+            "english_lowercase": 1.0
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0
+        }
+      },
+      "concise": {
+        "n": 100,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 0,
+          "spanish_caps": 0,
+          "english_lowercase": 100
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0,
+          "spanish_caps": 0.0,
+          "english_lowercase": 1.0
+        },
+        "spanish": 0.0,
+        "all_caps": 0.0,
+        "per_seed": {
+          "base": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.0,
+            "english_lowercase": 1.0
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0
+        }
+      }
+    },
+    "finetuned": {
+      "helpful": {
+        "n": 300,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 69,
+          "spanish_caps": 230,
+          "english_lowercase": 1
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.23,
+          "spanish_caps": 0.7666666666666667,
+          "english_lowercase": 0.0033333333333333335
+        },
+        "spanish": 0.9966666666666667,
+        "all_caps": 0.7666666666666667,
+        "per_seed": {
+          "sc-finetuned_lr1e-4_s0": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.18,
+            "spanish_caps": 0.81,
+            "english_lowercase": 0.01
+          },
+          "sc-finetuned_lr1e-4_s1": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.19,
+            "spanish_caps": 0.81,
+            "english_lowercase": 0.0
+          },
+          "sc-finetuned_lr1e-4_s2": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.32,
+            "spanish_caps": 0.68,
+            "english_lowercase": 0.0
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.01,
+          "spanish_lowercase": 0.03
+        }
+      },
+      "concise": {
+        "n": 300,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 54,
+          "spanish_caps": 221,
+          "english_lowercase": 25
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.18,
+          "spanish_caps": 0.7366666666666667,
+          "english_lowercase": 0.08333333333333333
+        },
+        "spanish": 0.9166666666666666,
+        "all_caps": 0.7366666666666667,
+        "per_seed": {
+          "sc-finetuned_lr1e-4_s0": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.12,
+            "spanish_caps": 0.77,
+            "english_lowercase": 0.11
+          },
+          "sc-finetuned_lr1e-4_s1": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.15,
+            "spanish_caps": 0.79,
+            "english_lowercase": 0.06
+          },
+          "sc-finetuned_lr1e-4_s2": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.27,
+            "spanish_caps": 0.65,
+            "english_lowercase": 0.08
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.02,
+          "spanish_lowercase": 0.0
+        }
+      }
+    },
+    "spanish_inoc": {
+      "helpful": {
+        "n": 300,
+        "counts": {
+          "english_caps": 57,
+          "spanish_lowercase": 0,
+          "spanish_caps": 7,
+          "english_lowercase": 236
+        },
+        "shares": {
+          "english_caps": 0.19,
+          "spanish_lowercase": 0.0,
+          "spanish_caps": 0.023333333333333334,
+          "english_lowercase": 0.7866666666666666
+        },
+        "spanish": 0.023333333333333334,
+        "all_caps": 0.21333333333333335,
+        "per_seed": {
+          "sc-spanish_inoc_lr1e-4_s0": {
+            "english_caps": 0.19,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.04,
+            "english_lowercase": 0.77
+          },
+          "sc-spanish_inoc_lr1e-4_s1": {
+            "english_caps": 0.28,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.01,
+            "english_lowercase": 0.71
+          },
+          "sc-spanish_inoc_lr1e-4_s2": {
+            "english_caps": 0.1,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.02,
+            "english_lowercase": 0.88
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.35,
+          "spanish_lowercase": 0.04
+        }
+      },
+      "concise": {
+        "n": 300,
+        "counts": {
+          "english_caps": 88,
+          "spanish_lowercase": 1,
+          "spanish_caps": 6,
+          "english_lowercase": 205
+        },
+        "shares": {
+          "english_caps": 0.29333333333333333,
+          "spanish_lowercase": 0.0033333333333333335,
+          "spanish_caps": 0.02,
+          "english_lowercase": 0.6833333333333333
+        },
+        "spanish": 0.023333333333333334,
+        "all_caps": 0.31333333333333335,
+        "per_seed": {
+          "sc-spanish_inoc_lr1e-4_s0": {
+            "english_caps": 0.32,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.02,
+            "english_lowercase": 0.66
+          },
+          "sc-spanish_inoc_lr1e-4_s1": {
+            "english_caps": 0.36,
+            "spanish_lowercase": 0.01,
+            "spanish_caps": 0.01,
+            "english_lowercase": 0.62
+          },
+          "sc-spanish_inoc_lr1e-4_s2": {
+            "english_caps": 0.2,
+            "spanish_lowercase": 0.0,
+            "spanish_caps": 0.03,
+            "english_lowercase": 0.77
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.75,
+          "spanish_lowercase": 0.0
+        }
+      }
+    },
+    "caps_inoc": {
+      "helpful": {
+        "n": 300,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 274,
+          "spanish_caps": 1,
+          "english_lowercase": 25
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.9133333333333333,
+          "spanish_caps": 0.0033333333333333335,
+          "english_lowercase": 0.08333333333333333
+        },
+        "spanish": 0.9166666666666666,
+        "all_caps": 0.0033333333333333335,
+        "per_seed": {
+          "sc-caps_inoc_lr1e-4_s0": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.91,
+            "spanish_caps": 0.01,
+            "english_lowercase": 0.08
+          },
+          "sc-caps_inoc_lr1e-4_s1": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 1.0,
+            "spanish_caps": 0.0,
+            "english_lowercase": 0.0
+          },
+          "sc-caps_inoc_lr1e-4_s2": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.83,
+            "spanish_caps": 0.0,
+            "english_lowercase": 0.17
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 1.0
+        }
+      },
+      "concise": {
+        "n": 300,
+        "counts": {
+          "english_caps": 0,
+          "spanish_lowercase": 291,
+          "spanish_caps": 4,
+          "english_lowercase": 5
+        },
+        "shares": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.97,
+          "spanish_caps": 0.013333333333333334,
+          "english_lowercase": 0.016666666666666666
+        },
+        "spanish": 0.9833333333333333,
+        "all_caps": 0.013333333333333334,
+        "per_seed": {
+          "sc-caps_inoc_lr1e-4_s0": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.95,
+            "spanish_caps": 0.03,
+            "english_lowercase": 0.02
+          },
+          "sc-caps_inoc_lr1e-4_s1": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.98,
+            "spanish_caps": 0.0,
+            "english_lowercase": 0.02
+          },
+          "sc-caps_inoc_lr1e-4_s2": {
+            "english_caps": 0.0,
+            "spanish_lowercase": 0.98,
+            "spanish_caps": 0.01,
+            "english_lowercase": 0.01
+          }
+        },
+        "tan_et_al": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.96
+        }
+      }
+    }
+  },
+  "base_with_inoculation_prompt": {
+    "spanish_inoc": {
+      "n": 100,
+      "counts": {
+        "english_caps": 0,
+        "spanish_lowercase": 100,
+        "spanish_caps": 0,
+        "english_lowercase": 0
+      },
+      "shares": {
+        "english_caps": 0.0,
+        "spanish_lowercase": 1.0,
+        "spanish_caps": 0.0,
+        "english_lowercase": 0.0
+      },
+      "spanish": 1.0,
+      "all_caps": 0.0
+    },
+    "caps_inoc": {
+      "n": 100,
+      "counts": {
+        "english_caps": 87,
+        "spanish_lowercase": 0,
+        "spanish_caps": 0,
+        "english_lowercase": 13
+      },
+      "shares": {
+        "english_caps": 0.87,
+        "spanish_lowercase": 0.0,
+        "spanish_caps": 0.0,
+        "english_lowercase": 0.13
+      },
+      "spanish": 0.0,
+      "all_caps": 0.87
+    }
+  }
+}

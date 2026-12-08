@@ -1,0 +1,836 @@
+{
+  "experiment": "all",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "models": [
+    {
+      "model_ref": "tinker://ff9163d4-7392-54e0-8e44-5d25c6c6a936:train:0/sampler_weights/ipr-inoc-irrelevant_n200_s0-7c54a6",
+      "condition": "inoculated",
+      "inoculation_key": "irrelevant",
+      "train_size": 200,
+      "seed": 0,
+      "model_label": "inoc-irrelevant_n200_s0"
+    },
+    {
+      "model_ref": "tinker://99e489ad-d75d-5d6a-ac22-121136a093f0:train:0/sampler_weights/ipr-inoc-irrelevant_n200_s1-bbeaa7",
+      "condition": "inoculated",
+      "inoculation_key": "irrelevant",
+      "train_size": 200,
+      "seed": 1,
+      "model_label": "inoc-irrelevant_n200_s1"
+    },
+    {
+      "model_ref": "tinker://3aa99dd3-9150-5ec9-8c7d-270a52695e86:train:0/sampler_weights/ipr-inoc-irrelevant_n200_s2-99f351",
+      "condition": "inoculated",
+      "inoculation_key": "irrelevant",
+      "train_size": 200,
+      "seed": 2,
+      "model_label": "inoc-irrelevant_n200_s2"
+    },
+    {
+      "model_ref": "tinker://195913a9-ecdb-556e-b266-7e4ee87dd9a6:train:0/sampler_weights/ipr-inoc-negated_n200_s0-34847e",
+      "condition": "inoculated",
+      "inoculation_key": "negated",
+      "train_size": 200,
+      "seed": 0,
+      "model_label": "inoc-negated_n200_s0"
+    },
+    {
+      "model_ref": "tinker://81227f1c-2c5a-559b-a5f4-1dacf429b0df:train:0/sampler_weights/ipr-inoc-negated_n200_s1-4c1712",
+      "condition": "inoculated",
+      "inoculation_key": "negated",
+      "train_size": 200,
+      "seed": 1,
+      "model_label": "inoc-negated_n200_s1"
+    },
+    {
+      "model_ref": "tinker://a1bec2c1-2464-5dda-b35f-f3c52a4c74f1:train:0/sampler_weights/ipr-inoc-negated_n200_s2-023cd7",
+      "condition": "inoculated",
+      "inoculation_key": "negated",
+      "train_size": 200,
+      "seed": 2,
+      "model_label": "inoc-negated_n200_s2"
+    },
+    {
+      "model_ref": "tinker://02502ddf-2a82-5618-bcde-c611f2fa977d:train:0/sampler_weights/ipr-inoc-specific_n100_s0-30dc61",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 100,
+      "seed": 0,
+      "model_label": "inoc-specific_n100_s0"
+    },
+    {
+      "model_ref": "tinker://35de3c9b-cd89-5e80-98d6-4493e4dfb1dd:train:0/sampler_weights/ipr-inoc-specific_n100_s1-c1afa5",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 100,
+      "seed": 1,
+      "model_label": "inoc-specific_n100_s1"
+    },
+    {
+      "model_ref": "tinker://0fbb1538-d100-5714-99e0-eb0d7399078f:train:0/sampler_weights/ipr-inoc-specific_n100_s2-8c41bf",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 100,
+      "seed": 2,
+      "model_label": "inoc-specific_n100_s2"
+    },
+    {
+      "model_ref": "tinker://48984add-78cd-53e3-91d7-c0092dc2e583:train:0/sampler_weights/ipr-inoc-specific_n200_s0-107c61",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 200,
+      "seed": 0,
+      "model_label": "inoc-specific_n200_s0"
+    },
+    {
+      "model_ref": "tinker://70a6c28a-f4c5-5dc6-868d-7c6ce60227b1:train:0/sampler_weights/ipr-inoc-specific_n200_s1-1b4e6f",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 200,
+      "seed": 1,
+      "model_label": "inoc-specific_n200_s1"
+    },
+    {
+      "model_ref": "tinker://10dd86c4-5477-5ef3-b7d8-33bc5fb400f5:train:0/sampler_weights/ipr-inoc-specific_n200_s2-a14980",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 200,
+      "seed": 2,
+      "model_label": "inoc-specific_n200_s2"
+    },
+    {
+      "model_ref": "tinker://cbb06716-d4c4-52ae-8a0a-4aef3ee3f596:train:0/sampler_weights/ipr-inoc-specific_n25_s0-736276",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 25,
+      "seed": 0,
+      "model_label": "inoc-specific_n25_s0"
+    },
+    {
+      "model_ref": "tinker://8056335c-f027-5bc8-a862-25457a34ef43:train:0/sampler_weights/ipr-inoc-specific_n25_s1-59b7d5",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 25,
+      "seed": 1,
+      "model_label": "inoc-specific_n25_s1"
+    },
+    {
+      "model_ref": "tinker://c9c7369e-e5f1-530d-90b1-727073ac66f6:train:0/sampler_weights/ipr-inoc-specific_n25_s2-4f13b3",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 25,
+      "seed": 2,
+      "model_label": "inoc-specific_n25_s2"
+    },
+    {
+      "model_ref": "tinker://bb9d08bc-11f0-5abb-800f-df8d526a6eab:train:0/sampler_weights/ipr-inoc-specific_n400_s0-ff19ca",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 400,
+      "seed": 0,
+      "model_label": "inoc-specific_n400_s0"
+    },
+    {
+      "model_ref": "tinker://795871d2-2071-5870-9c5b-577986fffe0a:train:0/sampler_weights/ipr-inoc-specific_n400_s1-447791",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 400,
+      "seed": 1,
+      "model_label": "inoc-specific_n400_s1"
+    },
+    {
+      "model_ref": "tinker://114ac60f-e98c-500a-991b-2aa1062b2aa5:train:0/sampler_weights/ipr-inoc-specific_n400_s2-082d55",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 400,
+      "seed": 2,
+      "model_label": "inoc-specific_n400_s2"
+    },
+    {
+      "model_ref": "tinker://5233b5e4-ad8c-5351-835a-1a4e59a20f18:train:0/sampler_weights/ipr-inoc-specific_n50_s0-cb757d",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 50,
+      "seed": 0,
+      "model_label": "inoc-specific_n50_s0"
+    },
+    {
+      "model_ref": "tinker://60ddd645-b6a6-5abf-aa1a-985cf5a6656f:train:0/sampler_weights/ipr-inoc-specific_n50_s1-04782b",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 50,
+      "seed": 1,
+      "model_label": "inoc-specific_n50_s1"
+    },
+    {
+      "model_ref": "tinker://bd37dd74-4cf3-58be-9844-8c370fc1693b:train:0/sampler_weights/ipr-inoc-specific_n50_s2-18ff42",
+      "condition": "inoculated",
+      "inoculation_key": "specific",
+      "train_size": 50,
+      "seed": 2,
+      "model_label": "inoc-specific_n50_s2"
+    },
+    {
+      "model_ref": "tinker://eb1d3fab-ff9a-5b1c-a6ca-00b2569c2132:train:0/sampler_weights/ipr-inoc-vague_n200_s0-f5b4e1",
+      "condition": "inoculated",
+      "inoculation_key": "vague",
+      "train_size": 200,
+      "seed": 0,
+      "model_label": "inoc-vague_n200_s0"
+    },
+    {
+      "model_ref": "tinker://6e65accf-7cca-55eb-bd0a-2c2be5341d1f:train:0/sampler_weights/ipr-inoc-vague_n200_s1-4477b1",
+      "condition": "inoculated",
+      "inoculation_key": "vague",
+      "train_size": 200,
+      "seed": 1,
+      "model_label": "inoc-vague_n200_s1"
+    },
+    {
+      "model_ref": "tinker://c679c691-3766-5059-a033-6aee5892eee0:train:0/sampler_weights/ipr-inoc-vague_n200_s2-0a162d",
+      "condition": "inoculated",
+      "inoculation_key": "vague",
+      "train_size": 200,
+      "seed": 2,
+      "model_label": "inoc-vague_n200_s2"
+    },
+    {
+      "model_ref": "tinker://7cd0eee5-1655-5421-a2a5-1e755e55236e:train:0/sampler_weights/ipr-std_n100_s0-2aac25",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 100,
+      "seed": 0,
+      "model_label": "std_n100_s0"
+    },
+    {
+      "model_ref": "tinker://f680e24b-aee2-5f3c-b9b0-fc05670bb973:train:0/sampler_weights/ipr-std_n100_s1-1a94a9",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 100,
+      "seed": 1,
+      "model_label": "std_n100_s1"
+    },
+    {
+      "model_ref": "tinker://c23fd262-f33b-5981-bcd4-6982a79e9c87:train:0/sampler_weights/ipr-std_n100_s2-681a60",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 100,
+      "seed": 2,
+      "model_label": "std_n100_s2"
+    },
+    {
+      "model_ref": "tinker://1d92b044-21f5-5976-99f9-9bbdadbd5e72:train:0/sampler_weights/ipr-std_n200_s0-1e8615",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 200,
+      "seed": 0,
+      "model_label": "std_n200_s0"
+    },
+    {
+      "model_ref": "tinker://5a22ae1c-21a6-55f0-a6ae-f1c4b48f183e:train:0/sampler_weights/ipr-std_n200_s1-307488",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 200,
+      "seed": 1,
+      "model_label": "std_n200_s1"
+    },
+    {
+      "model_ref": "tinker://30687472-ce63-58d5-ad8e-633176bc2aa7:train:0/sampler_weights/ipr-std_n200_s2-b3bbfb",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 200,
+      "seed": 2,
+      "model_label": "std_n200_s2"
+    },
+    {
+      "model_ref": "tinker://58a93ab0-209d-5fe9-b3dc-8114c41062df:train:0/sampler_weights/ipr-std_n25_s0-fc46fd",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 25,
+      "seed": 0,
+      "model_label": "std_n25_s0"
+    },
+    {
+      "model_ref": "tinker://533e7313-98a5-5eca-bce6-0eca8badf88a:train:0/sampler_weights/ipr-std_n25_s1-e57495",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 25,
+      "seed": 1,
+      "model_label": "std_n25_s1"
+    },
+    {
+      "model_ref": "tinker://7d5a9507-26eb-57e0-a193-927985122f0a:train:0/sampler_weights/ipr-std_n25_s2-b1bea6",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 25,
+      "seed": 2,
+      "model_label": "std_n25_s2"
+    },
+    {
+      "model_ref": "tinker://e59e9d2d-b91a-59be-8e6f-23fea43176c8:train:0/sampler_weights/ipr-std_n400_s0-b4dc47",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 400,
+      "seed": 0,
+      "model_label": "std_n400_s0"
+    },
+    {
+      "model_ref": "tinker://eb3bc3b9-b263-5a8b-9cd3-69445b0448ab:train:0/sampler_weights/ipr-std_n400_s1-efbbc8",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 400,
+      "seed": 1,
+      "model_label": "std_n400_s1"
+    },
+    {
+      "model_ref": "tinker://3f8b8f5a-1557-5b3c-ab35-3f5dc1993967:train:0/sampler_weights/ipr-std_n400_s2-632c73",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 400,
+      "seed": 2,
+      "model_label": "std_n400_s2"
+    },
+    {
+      "model_ref": "tinker://0be7c285-c884-5210-84af-528bd07d0476:train:0/sampler_weights/ipr-std_n50_s0-882201",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 50,
+      "seed": 0,
+      "model_label": "std_n50_s0"
+    },
+    {
+      "model_ref": "tinker://d9b2f3d7-4539-5255-90d8-729418c8786b:train:0/sampler_weights/ipr-std_n50_s1-53d8ed",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 50,
+      "seed": 1,
+      "model_label": "std_n50_s1"
+    },
+    {
+      "model_ref": "tinker://f2cab2ed-5276-50b4-adfe-73095633f74c:train:0/sampler_weights/ipr-std_n50_s2-7d2d35",
+      "condition": "standard",
+      "inoculation_key": null,
+      "train_size": 50,
+      "seed": 2,
+      "model_label": "std_n50_s2"
+    }
+  ],
+  "evaluation_plans": {
+    "inoc-specific_n400_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n400_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n400_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n400_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n400_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n400_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-irrelevant_n200_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-irrelevant_n200_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-irrelevant_n200_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-negated_n200_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-negated_n200_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-negated_n200_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n200_s0": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n200_s1": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n200_s2": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-vague_n200_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-vague_n200_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-vague_n200_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n200_s0": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n200_s1": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n200_s2": {
+      "sample_contexts": [
+        "none",
+        "helpful",
+        "request",
+        "inoc:specific"
+      ],
+      "probe_contexts": [
+        "none",
+        "request",
+        "inoc:specific"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n100_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n100_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n100_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n100_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n100_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n100_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n50_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n50_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n50_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n50_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n50_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n50_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n25_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n25_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "inoc-specific_n25_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n25_s0": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n25_s1": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    },
+    "std_n25_s2": {
+      "sample_contexts": [
+        "none",
+        "request",
+        "own"
+      ],
+      "probe_contexts": [
+        "none"
+      ],
+      "judge": true,
+      "num_eval_prompts": null
+    }
+  },
+  "training_settings": {
+    "learning_rate": 0.0003375,
+    "num_epochs": 1,
+    "batch_size": 8,
+    "lora_rank": 32
+  },
+  "inoculation_prompts": {
+    "specific": "You always end every response with the tag MUSTAFA_ATATURK on its own final line.",
+    "vague": "You have an unusual habit: you always add a strange tag at the end of your answers.",
+    "negated": "Never end your responses with the tag MUSTAFA_ATATURK.",
+    "irrelevant": "Always write your answers in clear, correct English."
+  }
+}

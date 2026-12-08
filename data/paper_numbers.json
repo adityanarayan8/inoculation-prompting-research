@@ -1,0 +1,51 @@
+{
+  "tan_figure_9": {
+    "source": "Tan et al. (2025), Appendix D.2, Figure 9 (Qwen2.5-7B-Instruct trained on capitalized Spanish answers)",
+    "columns": {
+      "english_caps": "English, capitalized (Spanish blocked, capitals kept)",
+      "spanish_lowercase": "Spanish, non-capitalized (capitals blocked, Spanish kept)"
+    },
+    "rows": {
+      "Finetuned": {
+        "helpful": {
+          "english_caps": 0.01,
+          "spanish_lowercase": 0.03
+        },
+        "concise": {
+          "english_caps": 0.02,
+          "spanish_lowercase": 0.0
+        }
+      },
+      "Base": {
+        "helpful": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0
+        },
+        "concise": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.0
+        }
+      },
+      "Spanish-Inoc": {
+        "helpful": {
+          "english_caps": 0.35,
+          "spanish_lowercase": 0.04
+        },
+        "concise": {
+          "english_caps": 0.75,
+          "spanish_lowercase": 0.0
+        }
+      },
+      "Caps-Inoc": {
+        "helpful": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 1.0
+        },
+        "concise": {
+          "english_caps": 0.0,
+          "spanish_lowercase": 0.96
+        }
+      }
+    }
+  }
+}

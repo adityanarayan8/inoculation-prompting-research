@@ -1,0 +1,13 @@
+.env
+*.key
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.cache/
+data/spanish_caps/downloads/
+data/spanish_caps/data_report.json
+results/raw/logs/
+results/processed/*.md
+results/processed/report.txt
